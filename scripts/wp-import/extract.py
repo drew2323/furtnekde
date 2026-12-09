@@ -541,6 +541,24 @@ def plain(s: str) -> str:
     return clean(H.unescape(re.sub('<[^>]+>', ' ', s or '')))
 
 
+# Editorial changes agreed during review (PR #12). Local images start with "/" and are read from public/.
+HOME_HERO = {'src': '/images/home/hero.webp', 'alt': 'Rodina s dítětem se dívá na panorama New Yorku'}
+COLLAGE_ALT = 'Koláž fotek z našich cest s dětmi'
+COLLAGE_HEADING = 'blog'
+
+
+def apply_overrides(pages: list) -> None:
+    home = next((p for p in pages if p['slug'] == '/'), None)
+    if not home:
+        return
+    hero = home['layout'][0]
+    collage = hero.get('image')
+    hero['image'] = HOME_HERO
+    target = next((b for b in home['layout'] if b.get('blockType') == 'section' and b.get('heading') == COLLAGE_HEADING), None)
+    if target is not None and collage and not target.get('image'):
+        target['image'] = {**collage, 'alt': collage.get('alt') or COLLAGE_ALT}
+
+
 def cmd_build():
     pages = json.loads((CACHE / 'wp-pages.json').read_text())
     posts = json.loads((CACHE / 'wp-posts.json').read_text())
@@ -561,6 +579,7 @@ def cmd_build():
             'wpModified': p['modified'],
             'layout': layout,
         })
+    apply_overrides(snap['pages'])
     for p in sorted(posts, key=lambda x: x['date'], reverse=True):
         root = parse(p['content']['rendered'])
         body = rich_html(root).strip()

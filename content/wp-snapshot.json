@@ -458,8 +458,8 @@
      ],
      "body": "<p>Není pravda, že s dětmi cestování končí. Jen je to úplně jiná disciplína.</p><p>Sdílíme pro vás naše osvědčené tipy a zkušenosti, které vám dodají jistotu na každé cestě.</p>",
      "image": {
-      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Navrh-bez-nazvu-25.png",
-      "alt": ""
+      "src": "/images/home/hero.webp",
+      "alt": "Rodina s dítětem se dívá na panorama New Yorku"
      },
      "gallery": [],
      "style": "hero"
@@ -571,7 +571,10 @@
      ],
      "cards": [],
      "body": "<p>Píšeme pro vás články, které vám usnadní cestování. </p>",
-     "image": null,
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Navrh-bez-nazvu-25.png",
+      "alt": "Koláž fotek z našich cest s dětmi"
+     },
      "gallery": [],
      "style": "default"
     },

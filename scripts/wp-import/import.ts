@@ -31,6 +31,10 @@ type Snapshot = {
 const SKIP_PAGES = new Set(['kurz-letadlem-s-detmi'])
 const COURSE_SLUGS = new Set(['letadlem-s-miminky-a-malymi-detmi', 'planovani-dovolene'])
 
+const LOCAL_MIME: Record<string, string> = {
+  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.avif': 'image/avif',
+}
+
 const apply = process.argv.includes('--apply') || process.env.WP_IMPORT_APPLY === '1'
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..')
 
@@ -49,7 +53,7 @@ async function main() {
   const mediaCache = new Map<string, Promise<number | null>>()
   const media = (img: Img): Promise<number | null> => {
     if (!img?.src) return Promise.resolve(null)
-    const filename = decodeURIComponent(new URL(img.src).pathname.split('/').pop() || '')
+    const filename = decodeURIComponent(new URL(img.src, 'https://local.invalid').pathname.split('/').pop() || '')
     if (!mediaCache.has(filename)) mediaCache.set(filename, loadMedia(img.src, img.alt, filename))
     return mediaCache.get(filename)!
   }
@@ -57,13 +61,22 @@ async function main() {
     const found = await payload.find({ collection: 'media', where: { filename: { equals: filename } }, limit: 1 })
     let id = found.docs[0]?.id as number | undefined
     if (!id && apply) {
-      const res = await fetch(src, { headers: { 'User-Agent': 'Mozilla/5.0 (furtnekde content migration)' } })
-      if (!res.ok) throw new Error(`Image download failed ${res.status}: ${src}`)
-      const data = Buffer.from(await res.arrayBuffer())
+      let data: Buffer
+      let mimetype: string
+      if (src.startsWith('/')) {
+        // Local asset shipped with the app (public/), e.g. the home hero photo.
+        data = await fs.readFile(path.join(root, 'public', src))
+        mimetype = LOCAL_MIME[path.extname(src).toLowerCase()] || 'application/octet-stream'
+      } else {
+        const res = await fetch(src, { headers: { 'User-Agent': 'Mozilla/5.0 (furtnekde content migration)' } })
+        if (!res.ok) throw new Error(`Image download failed ${res.status}: ${src}`)
+        data = Buffer.from(await res.arrayBuffer())
+        mimetype = res.headers.get('content-type') || 'image/png'
+      }
       const doc = await payload.create({
         collection: 'media',
         data: { alt: alt || filename.replace(/\.[a-z0-9]+$/i, '').replace(/[-_]+/g, ' ').trim() },
-        file: { data, mimetype: res.headers.get('content-type') || 'image/png', name: filename, size: data.length },
+        file: { data, mimetype, name: filename, size: data.length },
       })
       id = doc.id as number
     }

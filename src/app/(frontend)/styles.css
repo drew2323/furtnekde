@@ -29,3 +29,7 @@ body{color:var(--navy);background:#fbf8f3;font-size:16px}.container{width:min(12
 @media(max-width:900px){.cms-section--media .cms-section__grid{grid-template-columns:1fr}}
 .footer-main{grid-template-columns:minmax(260px,1.1fr) minmax(0,1.6fr) auto;align-items:start;gap:3rem}.footer-main>nav:first-of-type{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:.7rem 2rem}.footer-main .socials{flex-direction:column;align-items:flex-start;gap:.7rem}
 @media(max-width:900px){.footer-main{grid-template-columns:1fr}.footer-main>nav:first-of-type{grid-template-columns:1fr}}
+
+/* Compact rhythm (PR #12 review): less vertical space between and inside sections. */
+.section{padding:clamp(2rem,3.6vw,3.5rem) 0}.cms-section--hero{padding-top:clamp(1.5rem,3vw,2.5rem)}.heading{margin:.2rem 0 .8rem}.prose h2{margin:1.4rem 0 .6rem}.prose h3{margin:1.1rem 0 .5rem}.prose p{margin:.6rem 0}.cms-cards{margin-top:1.5rem}.cms-gallery{margin-top:1.25rem}.cms-section__grid{gap:clamp(1.5rem,3.5vw,3rem)}.hero-actions{margin-top:1.25rem}.post-body{padding:clamp(1.75rem,4vw,3rem) 0}.post-cover{margin-bottom:1.5rem}
+@media(max-width:600px){.section{padding:1.9rem 0}}
