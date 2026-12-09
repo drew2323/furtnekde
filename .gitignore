@@ -48,3 +48,7 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# WordPress import working files (re-fetch with scripts/wp-import/extract.py fetch)
+/scripts/wp-import/.cache/
+__pycache__/
