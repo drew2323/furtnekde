@@ -14,7 +14,7 @@ const articleFlightImage = '/images/home/article-flight.webp'
 const articlePlanImage = '/images/home/article-plan.webp'
 const articleStayImage = '/images/home/article-stay.webp'
 
-export const metadata: Metadata = { title: 'Furt někde | Cestování s dětmi po svém', description: 'Praktická pomoc rodičům, kteří chtějí cestovat s dětmi s menším stresem a chytřejším plánem.', robots: { index: false, follow: false } }
+export const metadata: Metadata = { title: 'Furt někde | Cestování s dětmi po svém', description: 'Praktická pomoc rodičům, kteří chtějí cestovat s dětmi s menším stresem a chytřejším plánem.' }
 
 const choices = [
   { icon: Plane, badge: 'Nejčastější', title: 'Čeká nás let s dítětem', text: 'Praktické rady a zkušenosti, které vám usnadní cestu letadlem s dětmi.', href: '/kurzy/letadlem-s-miminkem-a-malymi-detmi', link: 'Kurz létání' },

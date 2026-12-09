@@ -4,6 +4,7 @@ import { ArrowRight, Menu } from 'lucide-react'
 
 import { safeLinkHref } from '@/lib/safe-link'
 import { getSiteGlobals } from '../page-data'
+import { CookieSettingsButton } from './cookie-consent'
 import { Container } from './ui'
 
 type Globals = Awaited<ReturnType<typeof getSiteGlobals>>
@@ -33,7 +34,7 @@ export function SiteFooter({ footer }: { footer: Globals['footer'] }) {
       <nav aria-label="Navigace v patičce">{(footer.links || []).map((link) => <NavLink key={link.id} {...link} />)}</nav>
       <nav aria-label="Sociální sítě" className="socials">{(footer.socials || []).map((link) => <a href={safeLinkHref(link.href)} key={link.id} rel="noopener" target="_blank">{link.label}</a>)}</nav>
     </div>
-    <div className="footer-bottom"><span>{footer.legal || '© Furt někde'}</span>{footer.email && <a href={`mailto:${footer.email}`}>{footer.email}</a>}</div>
+    <div className="footer-bottom"><span>{footer.legal || '© Furt někde'}</span>{footer.email && <a href={`mailto:${footer.email}`}>{footer.email}</a>}<CookieSettingsButton /></div>
   </Container></footer>
 }
 

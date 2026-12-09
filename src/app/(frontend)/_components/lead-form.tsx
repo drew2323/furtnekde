@@ -5,14 +5,14 @@ import { useState } from 'react'
 type State = { kind: 'idle' | 'sending' } | { kind: 'done' | 'error'; message: string }
 
 /**
- * Sign-up form. With a campaign it adds the contact to the campaign's Ecomail list via
- * /api/subscribe; without one (e.g. the contact form, not yet wired) it sends nothing.
+ * Sign-up form: with a campaign it adds the contact to the campaign's Ecomail list via
+ * /api/subscribe. With a message field it is the contact form and e-mails the team via /api/contact.
  */
 export function LeadForm({
   askName, buttonLabel, withMessage, campaign, thankYouHref,
 }: { askName: boolean; buttonLabel: string; withMessage: boolean; campaign?: number; thankYouHref?: string }) {
   const [state, setState] = useState<State>({ kind: 'idle' })
-  const live = campaign !== undefined && !withMessage
+  const live = withMessage || campaign !== undefined
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -23,17 +23,18 @@ export function LeadForm({
     const form = new FormData(event.currentTarget)
     setState({ kind: 'sending' })
     try {
-      const res = await fetch('/api/subscribe', {
+      // The contact form (with a message) e-mails the team; sign-up forms go to Ecomail.
+      const res = await fetch(withMessage ? '/api/contact' : '/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          campaign, email: form.get('email'), name: form.get('name'), website: form.get('website'),
-          page: window.location.pathname,
+          campaign, email: form.get('email'), name: form.get('name'), message: form.get('message'),
+          website: form.get('website'), page: window.location.pathname,
         }),
       })
       const body = await res.json().catch(() => ({}))
       if (!res.ok || !body.ok) {
-        setState({ kind: 'error', message: body.message || 'Přihlášení se nepodařilo, zkuste to prosím znovu.' })
+        setState({ kind: 'error', message: body.message || 'Odeslání se nepodařilo, zkuste to prosím znovu.' })
         return
       }
       const target = thankYouHref || body.redirect
@@ -43,7 +44,7 @@ export function LeadForm({
       }
       setState({ kind: 'done', message: body.message || 'Díky! Mrkněte do e-mailu.' })
     } catch {
-      setState({ kind: 'error', message: 'Přihlášení se nepodařilo, zkuste to prosím znovu.' })
+      setState({ kind: 'error', message: 'Odeslání se nepodařilo, zkuste to prosím znovu.' })
     }
   }
 
@@ -52,7 +53,7 @@ export function LeadForm({
     <form className="lead-form" onSubmit={onSubmit}>
       {askName && <label>Jméno<input autoComplete="given-name" maxLength={100} name="name" type="text" /></label>}
       <label>E-mail<input autoComplete="email" name="email" required type="email" /></label>
-      {withMessage && <label>Zpráva<textarea name="message" rows={5} /></label>}
+      {withMessage && <label>Zpráva<textarea maxLength={5000} name="message" required rows={5} /></label>}
       <label aria-hidden="true" className="hp">Web<input autoComplete="off" name="website" tabIndex={-1} type="text" /></label>
       {state.kind === 'error' && <p className="form-error" role="alert">{state.message}</p>}
       <button className="button button--primary" disabled={state.kind === 'sending'} type="submit">
