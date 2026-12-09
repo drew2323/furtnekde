@@ -8,5 +8,7 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['./vitest.setup.ts'],
     include: ['tests/int/**/*.int.spec.ts'],
+    // Suites share one Postgres DB; parallel Payload init races on schema push (enum already exists).
+    fileParallelism: false,
   },
 })
