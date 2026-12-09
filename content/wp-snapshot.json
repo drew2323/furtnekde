@@ -1,0 +1,2191 @@
+{
+ "source": "https://furtnekde.cz",
+ "navigation": {
+  "items": [
+   {
+    "label": "Kurzy",
+    "href": "/letadlem-s-miminky-a-malymi-detmi",
+    "children": [
+     {
+      "label": "Létání s malými dětmi",
+      "href": "/letadlem-s-miminky-a-malymi-detmi"
+     },
+     {
+      "label": "Plánování dovolené",
+      "href": "/planovani-dovolene"
+     }
+    ]
+   },
+   {
+    "label": "Zdarma",
+    "href": "/odber-balici-seznam",
+    "children": [
+     {
+      "label": "Balící seznam",
+      "href": "/odber-balici-seznam"
+     },
+     {
+      "label": "Podcast",
+      "href": "/odber-podcast"
+     },
+     {
+      "label": "Cestovatelské tipy",
+      "href": "/odber-cestovaci-utery"
+     },
+     {
+      "label": "Webinář cestování s dětmi",
+      "href": "/odber-cestovani-s-detmi-webinar-short"
+     }
+    ]
+   },
+   {
+    "label": "Blog",
+    "href": "/blog",
+    "children": []
+   },
+   {
+    "label": "Kontakt",
+    "href": "/kontakt",
+    "children": []
+   }
+  ],
+  "cta": {
+   "label": "Kurz létání s dětmi",
+   "href": "/letadlem-s-miminky-a-malymi-detmi"
+  }
+ },
+ "footer": {
+  "tagline": "Jsme Tereza, Marek a Ben. Milujeme cestování a chceme pomoct i dalším rodinám sbírat zážitky. Protože ty vám nikdo nevezme.",
+  "links": [
+   {
+    "label": "Každé úterý 1 cestovací tip",
+    "href": "/odber-cestovaci-utery"
+   },
+   {
+    "label": "Poslechnout podcast",
+    "href": "/odber-podcast"
+   },
+   {
+    "label": "Kurz létání s dětmi",
+    "href": "/letadlem-s-miminky-a-malymi-detmi"
+   },
+   {
+    "label": "Kontakt",
+    "href": "/kontakt"
+   },
+   {
+    "label": "Obchodní podmínky",
+    "href": "/obchodni-podminky"
+   },
+   {
+    "label": "Zásady cookies",
+    "href": "/zasady-cookies-eu"
+   }
+  ],
+  "socials": [
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/jsme_furtnekde"
+   },
+   {
+    "label": "TikTok",
+    "href": "https://www.tiktok.com/@jsme_furtnekde"
+   },
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/profile.php?id=61555358873620"
+   }
+  ],
+  "legal": "© Furt někde"
+ },
+ "pages": [
+  {
+   "slug": "blog",
+   "title": "Blog",
+   "wpModified": "2025-03-23T11:07:32",
+   "layout": [
+    {
+     "blockType": "postList"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-objednavku",
+   "title": "Děkujeme za objednávku – kurzy",
+   "wpModified": "2024-11-13T10:49:20",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "hurá!",
+     "heading": "děkujeme za objednávku!",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Pokud jste kurz uhradili platbou online, přihlašovací údaje už na vás čekají ve vaší e-mailové schránce.</p><p>V případě, že platíte převodem, najdete tam platební údaje, a přístupy vám zašleme ihned po připsání platby na účet.</p><p>Pokud byste měli jakékoli dotazy, napište nám na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-odber",
+   "title": "Děkujeme za odběr – úterní tipy",
+   "wpModified": "2026-04-07T16:28:47",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tak a je to.",
+     "heading": "na cestování budete připraveni!",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Mrkněte do schránky, e-mail od nás už tam čeká. </p><p>Kdybyste na něj čekali podezřele dlouho, napište nám na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Mohlo by se vám hodit…",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Kurz Letadlem s dětmi",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Všechno, co potřebujete vědět před svým prvním letem. Informace, které byste hledali dlouhé hodiny. Ověřené, zaručené, vždycky po ruce a s naší podporou.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Kurz Plánování dovolené",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Naučíme vás, jak si naplánovat dovolenou s malým dítětem přesně podle sebe – flexibilně a za super cenu. Krok za krokem vás provedeme celým procesem.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tajný podcast ZDARMA",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/FURT.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Odhalte ty nejčastější chyby při létání s dětmi, kterým se dá snadno předejít! Pusťte si nás do uší kdykoli a kdekoli. </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-odber-balici-seznam",
+   "title": "Děkujeme za odběr – balící seznam",
+   "wpModified": "2024-11-13T10:49:21",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tak a je to.",
+     "heading": "hotovo!",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Seznam, podle kterého se sbalíte na každou dovolenou už letí k vám do schránky! </p><p>Pokud byste na něj čekali podezřele dlouho, napište nám na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Mohlo by se vám hodit…",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Kurz Letadlem s dětmi",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Všechno, co potřebujete vědět před svým prvním letem. Informace, které byste hledali dlouhé hodiny. Ověřené, zaručené, vždycky po ruce a s naší podporou.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Kurz Plánování dovolené",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Naučíme vás, jak si naplánovat dovolenou s malým dítětem přesně podle sebe – flexibilně a za super cenu. Krok za krokem vás provedeme celým procesem.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tajný podcast ZDARMA",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/FURT.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Odhalte ty nejčastější chyby při létání s dětmi, kterým se dá snadno předejít! Pusťte si nás do uší kdykoli a kdekoli. </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-odber-podcastova-serie",
+   "title": "Děkujeme za odběr – podcastová série",
+   "wpModified": "2024-11-13T17:23:13",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tak a je to.",
+     "heading": "Teď budete znát všechna tajemství!",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Odkaz na tajnou podcastovou sérii vám každou chvíli přijde do e-mailu.</p><p>Pokud byste na něj čekali podezřele dlouho, napište nám na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Mohlo by se vám hodit…",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Kurz Letadlem s dětmi",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Všechno, co potřebujete vědět před svým prvním letem. Informace, které byste hledali dlouhé hodiny. Ověřené, zaručené, vždycky po ruce a s naší podporou.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Kurz Plánování dovolené",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Naučíme vás, jak si naplánovat dovolenou s malým dítětem přesně podle sebe – flexibilně a za super cenu. Krok za krokem vás provedeme celým procesem.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tajný podcast ZDARMA",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/FURT.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Odhalte ty nejčastější chyby při létání s dětmi, kterým se dá snadno předejít! Pusťte si nás do uší kdykoli a kdekoli. </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-odber-vip",
+   "title": "Děkujeme za odběr – VIP",
+   "wpModified": "2024-11-13T16:28:17",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tak a je to.",
+     "heading": "hotovo!",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Už za pár týdnů vám budeme moct naplánovat tu nejlepší dovolenou! Až se tato služba spustí, budete to vědět jako první. </p><p>A kdyby cokoli, najdete nás na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Mohlo by se vám hodit…",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Kurz Letadlem s dětmi",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Všechno, co potřebujete vědět před svým prvním letem. Informace, které byste hledali dlouhé hodiny. Ověřené, zaručené, vždycky po ruce a s naší podporou.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Kurz Plánování dovolené",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Naučíme vás, jak si naplánovat dovolenou s malým dítětem přesně podle sebe – flexibilně a za super cenu. Krok za krokem vás provedeme celým procesem.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tajný podcast ZDARMA",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/FURT.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Odhalte ty nejčastější chyby při létání s dětmi, kterým se dá snadno předejít! Pusťte si nás do uší kdykoli a kdekoli. </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "dekujeme-za-odber-webinar",
+   "title": "Děkujeme za odběr – webinář",
+   "wpModified": "2025-06-01T17:26:05",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tak a je to.",
+     "heading": "webinář na vás čeká ve schránce",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Nezapomeňte si ho pustit co nejdříve – najdete v něm spoustu zkušeností a jedno překvapení! </p><p>Kdybyste na něj čekali podezřele dlouho, napište nám na <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a></p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Mohlo by se vám hodit…",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Kurz Letadlem s dětmi",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Všechno, co potřebujete vědět před svým prvním letem. Informace, které byste hledali dlouhé hodiny. Ověřené, zaručené, vždycky po ruce a s naší podporou.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Kurz Plánování dovolené",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Naučíme vás, jak si naplánovat dovolenou s malým dítětem přesně podle sebe – flexibilně a za super cenu. Krok za krokem vás provedeme celým procesem.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tajný podcast ZDARMA",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/FURT.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Odhalte ty nejčastější chyby při létání s dětmi, kterým se dá snadno předejít! Pusťte si nás do uší kdykoli a kdekoli. </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "/",
+   "title": "Home",
+   "wpModified": "2025-04-10T09:47:09",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "milujeme cestování",
+     "heading": "jsme furt někde. a vy můžete taky.",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "nenechte se připravit o zážitky",
+       "image": null,
+       "link": null,
+       "body": "<p>Zjistili jsme zajímavou věc – spousta rodičů chce cestovat, ale je z toho tak nervózní, že v prvních letech nikdy nevyrazí a zpětně si to pak vyčítají. Ą to je náš cíl – dodat vám odvahu a všechny informace, které potřebujete! Jsme v tom s vámi.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Není pravda, že s dětmi cestování končí. Jen je to úplně jiná disciplína.</p><p>Sdílíme pro vás naše osvědčené tipy a zkušenosti, které vám dodají jistotu na každé cestě.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Navrh-bez-nazvu-25.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "O nás",
+     "heading": "jsme tereza, marek a ben",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Rodina, která miluje cestování</h3><p>Jenže když se narodil Ben, slyšeli jsme, že …je dobře, že jsme toho viděli dost, když to ještě šlo, …nám to teď na pár let končí a už se nikam nepodíváme. Nedalo nám to. Pomalu jsme to začali zkoušet. Ve třech týdnech jsme ho vzali do obytky. V šesti týdnech do Norimberka. Pak do Polska, Itálie, Rakouska. A když jsme zjistili, že je to s ním všechno vlastně snadný, troufli jsme si i na Ameriku a Kanadu.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/10/IMG_3910-scaled-1.avif",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "stačí si vybrat",
+     "heading": "co vás čeká?",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Čeká nás první let s malým dítětem",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-17.png",
+        "alt": ""
+       },
+       "link": {
+        "label": "chci letět bez stresu",
+        "href": "/kurz-letadlem-s-detmi"
+       },
+       "body": "<p>V našem online kurzu najdete všechno, co potřebujete vědět před svým prvním letem.</p><p>Ověřené informace, které byste hledali dlouhé hodiny. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Chceme si naplánovat dovolenou sami",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/8.png",
+        "alt": ""
+       },
+       "link": {
+        "label": "to je přesně pro mě",
+        "href": "/planovani-dovolene"
+       },
+       "body": "<p>V kurzu plánování dovolené vás naučíme, jak si naplánovat dovolenou s malým dítětem přesně podle sebe.</p><p>Rychle, za super cenu a přesně podle svých představ.  </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Chci naplánovat dovolenou na míru",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/9.png",
+        "alt": ""
+       },
+       "link": {
+        "label": "chci vědět víc",
+        "href": "/odber-vip-sluzba"
+       },
+       "body": "<p>VIP varianta – řeknete nám svou představu a zbytek je na nás – naplánujeme vám dovolenou, zajistíme letenky a budeme neustále na příjmu na jakékoli dotazy.</p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Co říkají rodiče, kteří našimi kurzy prošli?",
+     "buttons": [],
+     "cards": [],
+     "body": "“Moc se mi líbí, všechno přehledné, dobře se orientuje, žádné zbytečnosti, ale všechny potřebné informace na jednom místě.”<h3>— MICHAELA H.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "objevte TAJNOU PODCASTOVOU SÉRII zdarma",
+     "heading": "FURT NĚKDE VE VZDUCHU",
+     "buttons": [
+      {
+       "label": "nechci dělat chyby",
+       "href": "/odber-podcast"
+      }
+     ],
+     "cards": [],
+     "body": "<h3>Jak létat s malými dětmi bez stresu</h3><ul><li>Proč vůbec létat s malými dětmi?</li><li>Jaké jsou nejčastější chyby ještě před odletem?</li><li>Největší chyby, které se dělají v letadle s malými dětmi</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/fn-podcast.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "blog",
+     "buttons": [
+      {
+       "label": "na všechny články",
+       "href": "/blog"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Píšeme pro vás články, které vám usnadní cestování. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "postList"
+    }
+   ]
+  },
+  {
+   "slug": "kontakt",
+   "title": "Kontakt",
+   "wpModified": "2024-11-13T17:22:57",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "kontakt",
+     "heading": "potřebujete nám napsat?",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Chcete se zeptat, nebo spolupracovat? Těšíme se na vaši zprávu! </p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": true,
+     "buttonLabel": "Odeslat",
+     "anchor": "form"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Kontaktní údaje:",
+     "buttons": [],
+     "cards": [],
+     "body": "<p><strong>TEREZA JANDOVA &amp; MAREK JANDA<br></strong><strong>E-mail:</strong> <a href=\"mailto:jsme@furtnekde.cz\">jsme@furtnekde.cz</a><br><strong>Telefon:</strong> <a href=\"tel:+420606789130\">+420 606 789 130</a><br><strong>Adresa:</strong> Pod Strání 23, Praha 10<br><strong>IČ:</strong> 88277143</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "kurz-letadlem-s-detmi",
+   "title": "Letadlem s miminky a malými dětmi",
+   "wpModified": "2026-04-12T16:15:54",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "ONLINE KURZ",
+     "heading": "LETADLEM S MIMINKY A MALÝMI DĚTMI",
+     "buttons": [
+      {
+       "label": "chci letět bez stresu >>",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Všechno co potřebujete vědět před prvním letem – na jednom místě, bez hodin hledání, s osobní podporou. </p><p>★★★★★ Přes 300 rodin už létá s klidem</p><p><strong>S kódem LETIM30 teď s 30% slevou</strong> •  okamžitý přístup  •  platba kartou</p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "znáte to taky?",
+     "heading": "Před prvním letem jsem strávila hodiny hledáním všech možných rad a tipů.",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Fóra, maminkové skupiny, protichůdné rady. Někdo říkal ať kojím při vzletu. Jiný že to nepomáhá. Někdo že priority boarding stojí za to. Jiný že je to zbytečné.</p><p>A já pořád nevěděla: co si zabalit? Kde budeme sedět? Co když bude plakat? Co když mu budou bolet ouška?</p><p><strong>Ten pocit nejistoty před prvním letem – přesně proto vznikl tento kurz.</strong></p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "300+ rodin zvládlo první let s klidem díky tomuto kurzu",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>“Díky vašim radám jsme to zmákli na jedničku.”</p><p><em>“Kurz mi moc pomohl zbytečně se nestresovat a díky tomu náš první dlouhý let dopadl výborně. A to jen díky vám. Moc děkujeme a určitě doporučíme dále. Držíme vám palce a těšíme se na další cestovatelské rady a tipy. ❤️”</em></p><h3>— ŠÁRKA</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "pro koho je kurz?",
+     "heading": "Kurz je pro vás, pokud ↓",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>✓Čekáte první let s miminkem nebo malým dítětem</p><p>✓Chcete být připraveni na všechno – od balení po přistání</p><p>✓Nechcete trávit hodiny hledáním protichůdných rad</p><p>✓Chcete si let užít, ne ho přežít</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "představujeme",
+     "heading": "online kurz létání s miminky a malými dětmi",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Všechno, co potřebujete pro let v klidu na jednom místě. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "ČÁST 1",
+     "heading": "Než vyrazíte",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": "ČÁST 2",
+       "title": "Na letišti bez stresu",
+       "image": null,
+       "link": null,
+       "body": "<ul><li>Priority boarding – kdy se vyplatí a kdy ne</li><li>Bezpečnostní kontrola s miminkem</li><li>Kočárek, autosedačka, nosítko – formality i tipy</li><li>Jak se vyhnout frontám na Letišti Praha</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 3",
+       "title": "V letadle - to nejdůležitější!",
+       "image": null,
+       "link": null,
+       "body": "<ul><li>Jak předejít bolesti oušek</li><li>Přebalování na palubě - jak to funguje a co 100% s sebou?</li><li>Jak pomoci děťátku usnout</li><li>Jak dítě při letu zabavit</li><li>Kojení a umělé mléko na palubě</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 4",
+       "title": "Bonusová témata",
+       "image": null,
+       "link": null,
+       "body": "<p>Přidáváme porci praktických tipů, které se vám můžou hodit. </p><ul><li>Rozhovory s lékařkou a nutriční terapeutkou</li><li>Tipy, jak na jet-lag</li><li>Slevové kódy od našich partnerů</li></ul>"
+      }
+     ],
+     "body": "<p>Plánování a příprava je nesmírně důležitá, a tak ji také věnujeme dostatek času.</p><ul><li>Cestovní doklady - řekneme vám, co si zařádit.</li><li>Jak koupit letenky správně a co nejlevněji</li><li>Které sedadlo vybrat aby seděli všichni spolu</li><li>Jak zabalit tak aby vám nic nechybělo</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/VZDY-PO-RUCE.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [
+      {
+       "label": "chci letět bez stresu >>",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Jdete do toho? </p><p>Přístup do kurzu získáte ihned po zaplacení. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "nejste na to sami",
+     "heading": "Připravíme vás na všechno",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>✅ Jsme vám k dispozici i na osobní konzultaci. </p><p>✅ Pomůžeme vám s výběrem letenek. </p><p>✅ Ověřené informace, obsah jsme konzultovali s odborníky – v kurzu najdete i kapitolu s lékařkou či nutriční terapeutkou.</p><p>✅ Kurz je dostupný na webu, v mobilu i v mobilní aplikaci, klidně při nočním kojení, nebo na procházce s kočárkem.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Snimek-obrazovky-2024-07-10-v-20.08.52.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "Kurz mě opravdu mile překvapil. Předčil moje očekávání a dal mi i mnohem více. Opravdu to stojí za to ! ❤️<h3>— JOSEFÍNA H.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Dovolená v klidu začíná tady.👇</p><h3>nejlepší cena</h3><ul><li>Okamžitý přístup do kurzu</li><li>Přes 40 témat - připravíme vás na let od A do Z. Vyhnete se častým chybám a naučíme vás i šetřit peníze při nákupu letenek.</li><li>Naše přímá podpora - kdykoli nám můžete napsat a doptat se na individuální věci.</li><li>Certifikát cestovatele zdarma - abyste měli na svůj první let památku.</li><li>Přístup na rok, nebo déle za zvýhodněnou cenu.</li><li>Koupí také získáte zážitky! Nenecháte si je vzít, protože budete vědět, že to zvládnete. S přehledem.</li></ul>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "fapiForm",
+     "anchor": "form",
+     "formId": "965e17d4-444d-46df-8087-ca5908b95635"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "stovky rodičů nám věří",
+     "heading": "tihle rodiče už LÉTAJÍ V KLIDU",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "— Barbora J.",
+       "image": null,
+       "link": null,
+       "body": "<p>Váš kurz je nejlepší investice co se týče informovanosti!!! Děkuji.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— Anna",
+       "image": null,
+       "link": null,
+       "body": "<p>Chtěla jsem moc poděkovat za váš kurz, opravdu to člověka podpoří! 👏 Let jsme zvládly naprosto bez problémů i díky vašim radám. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— LUCIE H.",
+       "image": null,
+       "link": null,
+       "body": "<p>Kurz je nabitý informacemi, které ocení každý rodič, který se chystá na let s dítětem. Samostatně bych se k těmto informacím snažila dopátrat hodiny, v kurzu se mi navíc líbí i dostatek osobních zkušeností. </p>"
+      }
+     ],
+     "body": "<p>Takovéhle zprávy nám vždycky udělají největší radost!</p>",
+     "image": null,
+     "gallery": [],
+     "style": "testimonials"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už se na vás těšíme!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "CO AŽ SI OBJEDNÁTE?",
+     "heading": "PŘÍSTUP ZÍSKÁTE IHNED",
+     "buttons": [
+      {
+       "label": "JDU DO TOHO",
+       "href": "#form"
+      }
+     ],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Zaplatíte",
+       "image": null,
+       "link": null,
+       "body": "<p>Doporučujeme kartou nebo přes Apple Pay – objednávka je v tu chvíli zaplacená ihned. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Pošleme vám e-mail",
+       "image": null,
+       "link": null,
+       "body": "<p>Pak už od nás dostanete e-mail, ve kterém najdete i odkaz do kurzu na platformě.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Můžete se přihlásit",
+       "image": null,
+       "link": null,
+       "body": "<p>Založíte si svůj účet a hned máte přístup k veškerému obsahu. Těšíme se na vás! </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "faq",
+     "heading": "otázky? máme odpovědi",
+     "items": [
+      {
+       "question": "Jaká témata jsou v kurzu pokrytá?",
+       "answer": "Seznam všech modulů najdete na stránce výše – dali jsme si záležet na tom, abychom pokryli letání s malými dětmi od začátku do konce. Proto se věnujeme třeba i plánování cesty a výběru správných letenek."
+      },
+      {
+       "question": "Jsou kurzy vhodné pro rodiče s dětmi různého věku?",
+       "answer": "Nejrozsáhlejší část je věnována dětem do dvou let, protože zejména pro ně platí specifická pravidla."
+      },
+      {
+       "question": "Co když budu mít doplňující otázky?",
+       "answer": "I na to jsme mysleli a proto je v kurzu také uzavřená skupina, kde se nás můžete na cokoli doptat. Rádi vás nasměrujeme a poradíme."
+      },
+      {
+       "question": "Kdy dostanu přístupové údaje",
+       "answer": "Přístupové údaje vám přijdou do e-mailu nejpozději do 24 hodin od zaplacení, zpravidla to ale bývá dříve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "letadlem-s-miminky-a-malymi-detmi",
+   "title": "Letadlem s miminky a malými dětmi 2",
+   "wpModified": "2026-06-06T14:17:02",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "ONLINE KURZ, SE KTERÝM SE UŽ NEBUDETE BÁT",
+     "heading": "PRVNÍ LET S DÍTĚTEM NEMUSÍ BÝT STRES",
+     "buttons": [
+      {
+       "label": "CHCI LETĚT BEZ STRESU",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Přesně víte, co zabalit, kde sedět, co dělat při vzletu a jak zvládnout letiště i letadlo v klidu.</p><p>⭐⭐⭐⭐⭐  Přes 300 rodin už létá s klidem</p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "nic dalšího nepotřebujete",
+     "heading": "informace, které byste hledali hodiny.",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Základ pohodového letu je připravený rodič. A my vám můžeme garantovat, že si po absolvování kurzu budete 100% jistí, že to zvládnete!</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Víme, že to může být stres. Ale taky, že to stresující být vůbec nemusí.",
+     "buttons": [],
+     "cards": [],
+     "body": "<blockquote><p>Příprava je základ. Jenže není v silách běžného rodiče dohledat všechny informace, které před prvním letem potřebuje.</p></blockquote><blockquote><p>Kojit při vzletu? Jak vybrat sedačky? Co kočárek? Co dělat když dítě pláče?</p></blockquote><blockquote><p>Přesně proto vznikl tento kurz.</p></blockquote><blockquote><p>Ne proto, abyste byli dokonalí rodiče.</p></blockquote><blockquote><p>Ale proto, abyste do letadla nastupovali s pocitem, že víte, co děláte.</p></blockquote>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_3729-scaled.jpeg",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "stovky rodičů nám věří",
+     "heading": "tihle rodiče už LÉTAJÍ V KLIDU",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "— Barbora J.",
+       "image": null,
+       "link": null,
+       "body": "<p>Váš kurz je nejlepší investice co se týče informovanosti!!! Děkuji.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— Anna",
+       "image": null,
+       "link": null,
+       "body": "<p>Chtěla jsem moc poděkovat za váš kurz, opravdu to člověka podpoří! 👏 Let jsme zvládly naprosto bez problémů i díky vašim radám. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— LUCIE H.",
+       "image": null,
+       "link": null,
+       "body": "<p>Kurz je nabitý informacemi, které ocení každý rodič, který se chystá na let s dítětem. Samostatně bych se k těmto informacím snažila dopátrat hodiny, v kurzu se mi navíc líbí i dostatek osobních zkušeností. </p>"
+      }
+     ],
+     "body": "<p>Takovéhle zprávy nám vždycky udělají největší radost!</p>",
+     "image": null,
+     "gallery": [],
+     "style": "testimonials"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "představujeme",
+     "heading": "online kurz létání s miminky a malými dětmi",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Všechno, co potřebujete pro let v klidu na jednom místě. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "40+ PRAKTICKÝCH TÉMAT",
+     "heading": "CO SE V KURZU DOZVÍTE?",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": "ČÁST 1",
+       "title": "Před odletem",
+       "image": null,
+       "link": null,
+       "body": "<p>Plánování a příprava je nesmírně důležitá, a tak ji také věnujeme dostatek času.</p><ul><li>Cestovní doklady - řekneme vám, co si zařádit.</li><li>Od kdy mohou děti do letadla a jaká jsou pravidla aerolinek?</li><li>Kupujeme letenky - jak to udělat správně a co nejlevněji?</li><li>Vybíráme sedadla - jaké místo je nejlepší a jak na to, abyste seděli všichni spolu?</li><li>Balení - ujistíme se, že na nic nezapomenete!</li><li>Jídlo a pití - co můžete mít s sebou, co se nám osvědčilo a super recepty od nutriční poradkyně.</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 2",
+       "title": "Na letišti",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/2.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Aby šlo všechno hladce a bez stresu, je důležité se správně připravit a usnadnit si, co se dá.</p><ul><li>Jak je to s kočárkem, autosedačkem a nosítkem? Formality i praktické tipy.</li><li>Jak to probíhá na letišti v Praze? Kam jít a jak se vyhnout dlouhým frontám?</li><li>Bezpečnostní kontrola s miminkem - na co pozor a jak se připravit.</li><li>Nástup do letadla - ty nejdůležitější tipy.</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 3",
+       "title": "V letadle",
+       "image": null,
+       "link": null,
+       "body": "<p>Čeká vás spousta specifických a nových situacích. Přesně ale budete vědět, jak je řešit, aby byl let v kldiu a pohodě.</p><ul><li>Jak předejít bolesti oušek</li><li>Přebalování na palubě - jak to funguje a co 100% s sebou?</li><li>Jak pomoci děťátku usnout</li><li>Jak dítě při letu zabavit</li><li>Kojení a umělé mléko</li><li>Jak zvládnout kráké i dálkové lety</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 4",
+       "title": "Po příletu",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-12.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Přidáváme porci praktických tipů, které se vám můžou hodit. </p><ul><li>Rozhovory s odborníky</li><li>Jak na jet-lag</li><li>Bonusové tipy z praxe</li><li>Slevové kódy od našich partnerů</li></ul>"
+      }
+     ],
+     "body": "<p>Kurz nemusíte studovat celý najednou. Stačí otevřít to, co právě řešíte.</p><p>📅 Ještě nemáte koupené letenky?<br>→ Začněte modulem Kupujeme letenku.</p><p>🧳 Letenky už máte?<br>→ Přesuňte se do sekce Balení.</p><p>✈️ Odlet je za pár dní?<br>→ Projděte si letiště a letadlo.</p><p>🌴 Už jste v destinaci?<br>→ Podívejte se na jet lag a bonusové tipy.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/VZDY-PO-RUCE.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "nejste na to sami",
+     "heading": "Bez zalhcení. Jen to, co potřebujete.",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "ověřené informace, které vám ušetří hodiny hledání",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "možnost se na cokoli doptat individuálně",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "pravidelné soutěže o cestovací dárky",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "ekluzivní slevy, se kterými ušetříte",
+       "image": null,
+       "link": null,
+       "body": ""
+      }
+     ],
+     "body": "<p>✅ Čerpáme z vlastních zkušeností. </p><p>✅ Ověřené informace, obsah jsme konzultovali s odborníky – v kurzu najdete i kapitolu s lékařkou či nutriční terapeutkou.</p><p>✅ Kurz je dostupný na webu, v mobilu i v mobilní aplikaci, klidně při nočním kojení, nebo na procházce s kočárkem.</p><p>✅ Po přihlášení získáte přístup také ke všem aktualizacím, novinkám i vylepšením v průběhu roku.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Snimek-obrazovky-2024-07-10-v-20.08.52.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "bonusy v hodnotě 1 600 Kč",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": "e-book",
+       "title": "oblečení do letadla",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/3.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Praktický průvodce oblečením pro vás i vaše nejmenší. </p>"
+      },
+      {
+       "eyebrow": "e-book",
+       "title": "svačinky do letadla",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/2.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Spolu s nutriční poradkyní jsme pro vás sestavili vyvážené recepty.</p>"
+      },
+      {
+       "eyebrow": "e-book",
+       "title": "balící seznam",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/11/1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p>Dáme pozor, abyste už nikdy na nic nezapomněli. </p>"
+      }
+     ],
+     "body": "<p>Při objednávce nyní získáte e-booky v hodnotě 1600 Kč!</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "i vy můžete letět bez stresu",
+     "buttons": [],
+     "cards": [],
+     "body": "Kurz mě opravdu mile překvapil. Předčil moje očekávání a dal mi i mnohem více. Opravdu to stojí za to ! ❤️<h3>— JOSEFÍNA H.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "víte,",
+     "heading": "co rodiče nejčastěji řeší?",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Pro koho kurz není?",
+       "image": null,
+       "link": null,
+       "body": "<ul><li>létáte s dětmi několikrát ročně</li><li>znáte pravidla aerolinek nazpaměť</li><li>víte přesně co zabalit a jak řešit krizové situace</li></ul>"
+      },
+      {
+       "eyebrow": null,
+       "title": "A pro koho náš kurz je?",
+       "image": null,
+       "link": null,
+       "body": "<ul><li>čeká vás první let</li><li>chcete mít vše na jednom místě</li><li>nechcete trávit večery ve facebookových skupinách</li></ul>"
+      }
+     ],
+     "body": "<p>• Co když bude dítě plakat?<br>• Jak je to s kočárkem?<br>• Co si můžeme vzít na palubu?<br>• Jak vybrat správná sedadla?<br>• Jak zabavit dítě během letu?</p><p>→ Na všechny tyto situace vás připravíme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "TĚŠÍME SE NA VÁS!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<h3><strong>Za týden můžete dál hledat informace po internetu.</strong></h3><h3><strong>Nebo dnes za hodinu vědět všechno, co potřebujete.</strong></h3><p>👇</p><h3>nejlepší cena</h3><ul><li>Okamžitý přístup do kurzu</li><li>Přes 40 témat - připravíme vás na let od A do Z. Vyhnete se častým chybám a naučíme vás i šetřit peníze při nákupu letenek.</li><li>Naše přímá podpora - kdykoli nám můžete napsat a doptat se na individuální věci.</li><li>Certifikát cestovatele zdarma - abyste měli na svůj první let památku.</li><li>Přístup na rok, nebo déle za zvýhodněnou cenu.</li><li>Koupí také získáte zážitky! Nenecháte si je vzít, protože budete vědět, že to zvládnete. S přehledem.</li></ul>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "fapiForm",
+     "anchor": "form",
+     "formId": "965e17d4-444d-46df-8087-ca5908b95635"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "více než 300 rodičů už létá s klidem",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>“Díky vašim radám jsme to zmákli na jedničku.”</p><p>“Kurz mi moc pomohl zbytečně se nestresovat a díky tomu náš první dlouhý let dopadl výborně. A to jen díky vám. Moc děkujeme a určitě doporučíme dále. Držíme vám palce a těšíme se na další cestovatelské rady a tipy. ❤️”</p><h3>— ŠÁRKA</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "CO AŽ SI OBJEDNÁTE?",
+     "heading": "PŘÍSTUP ZÍSKÁTE IHNED",
+     "buttons": [
+      {
+       "label": "JDU DO TOHO",
+       "href": "#form"
+      }
+     ],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Zaplatíte",
+       "image": null,
+       "link": null,
+       "body": "<p>Doporučujeme kartou nebo přes Apple Pay – objednávka je v tu chvíli zaplacená ihned. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Pošleme vám e-mail",
+       "image": null,
+       "link": null,
+       "body": "<p>Pak už od nás dostanete e-mail, ve kterém najdete i odkaz do kurzu na platformě.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Můžete se přihlásit",
+       "image": null,
+       "link": null,
+       "body": "<p>Založíte si svůj účet a hned máte přístup k veškerému obsahu. Těšíme se na vás! </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "faq",
+     "heading": "otázky? máme odpovědi",
+     "items": [
+      {
+       "question": "Jaká témata jsou v kurzu pokrytá?",
+       "answer": "Seznam všech modulů najdete na stránce výše – dali jsme si záležet na tom, abychom pokryli letání s malými dětmi od začátku do konce. Proto se věnujeme třeba i plánování cesty a výběru správných letenek."
+      },
+      {
+       "question": "Jsou kurzy vhodné pro rodiče s dětmi různého věku?",
+       "answer": "Nejrozsáhlejší část je věnována dětem do dvou let, protože zejména pro ně platí specifická pravidla."
+      },
+      {
+       "question": "Co když budu mít doplňující otázky?",
+       "answer": "I na to jsme mysleli a proto je v kurzu také uzavřená skupina, kde se nás můžete na cokoli doptat. Rádi vás nasměrujeme a poradíme."
+      },
+      {
+       "question": "Kdy dostanu přístupové údaje",
+       "answer": "Přístupové údaje vám přijdou do e-mailu nejpozději do 24 hodin od zaplacení, zpravidla to ale bývá dříve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "obchodni-podminky",
+   "title": "Obchodní podmínky",
+   "wpModified": "2024-11-06T16:54:12",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "Obchodní podmínky",
+     "buttons": [],
+     "cards": [],
+     "body": "Odesláním objednávky, tedy kliknutím na tlačítko „Dokončit nákup“ na stránkách <a href=\"/\">www.furtnekde.cz</a> potvrzujete, že jste se seznámili s obchodními podmínkami a že jim plně rozumíte a souhlasíte s nimi. Pokud tomu tak není, na uvedené tlačítko prosím neklikejte.\n\nPodrobnosti naleznete v níže uvedených všeobecných obchodních podmínkách, které jsou nedílnou součástí každé, se mnou uzavřené, kupní smlouvy na Vámi vybraný digitální produkt.",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "1. Obecná ustanovení",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>1.1 Tyto všeobecné obchodní podmínky společnosti Marek Janda, Pod Strání 2162/23, Praha 10, IČ:88277143, e-mail furtnekde@gmail.com, telefon 606 789 130 upravují v souladu s ustanovením § 1751 odst. 1 zákona č. 89/2012 Sb., občanský zákoník, ve znění pozdějších předpisů („Občanský zákoník“) vzájemná práva a povinnosti Vás, jakožto kupujících, a mě, jakožto prodávající, vzniklá v souvislosti nebo na základě kupní smlouvy („Smlouva“) uzavřené prostřednictvím E-shopu na webových stránkách, www. furtnekde.cz.</p><p>1.2. Podmínky blíže vymezují a upřesňují práva a povinnosti prodávající a kupujícího (dále také „zákazník“ či „účastník“).</p><p>1.3. Ustanovení obchodních podmínek jsou nedílnou součástí kupní smlouvy.</p><p>1.4. Je-li smluvní stranou spotřebitel (jiná osoba, než podnikatel, který činí objednávku v rámci své podnikatelské činnosti), řídí se vztahy neupravené obchodními podmínkami také občanským zákoníkem (č. 89/2012 Sb.) a zákonem o ochraně spotřebitele (č. 634/1992 Sb.).</p><p>1.5. Tyto obchodní podmínky jsou uvedeny na webových stránkách prodávající a platí pro prodej digitálních produktů prodávající na webových stránkách www.furtnekde.cz</p><h3>2. Objednávka a uzavření kupní smlouvy</h3><p>2.1. Označení produktu, popis jeho hlavních vlastností a cena, je uvedeno na webových stránkách prodávajícího. Nabídka prodeje zůstává v platnosti po dobu, kdy je zobrazována na webovém rozhraní.</p><p>2.2 Prodejní formulář obsahuje vždy informace o zákazníkovi, objednávaném produktu, ceně včetně uvedení daní a poplatků, způsobu úhrady kupní ceny, údaje o požadovaném způsobu doručení. Náklady vzniklé zákazníkovi při použití komunikačních prostředků na dálku v souvislosti s uzavřením kupní smlouvy (náklady na internetové připojení, náklady na telefonní hovory) si hradí zákazník sám.</p><p>2.3. Smluvní vztah mezi prodávající a zákazníkem vzniká odesláním objednávky (nikoliv až po potvrzení objednávky). Objednávku podá zákazník kliknutím na tlačítko „Odeslat “. Od tohoto momentu vznikají mezi ním a prodávající vzájemná práva a povinnosti, jež jsou vymezeny kupní smlouvou a těmito všeobecnými obchodními podmínkami. Podáním objednávky zákazník stvrzuje, že se seznámil s těmito všeobecnými obchodními podmínkami a že s nimi souhlasí. Podmínkou platné elektronické objednávky je vyplnění všech předepsaných údajů a náležitostí uvedených v prodejním formuláři. Prodávající vylučuje přijetí nabídky s dodatkem nebo odchylkou.</p><p>2.4. Informace o jednotlivých technických krocích vedoucí k uzavření smlouvy jsou patrné z procesu objednávání a zákazník má možnost před vlastním odesláním objednávky ji zkontrolovat a případně opravit. Údaje uvedené v objednávce jsou prodávajícím považovány za správné.</p><p>2.5. Zákazník souhlasí s použitím prostředků komunikace na dálku při uzavírání smlouvy.</p><p>2.6. Smlouva je uzavírána v českém jazyce. Smlouva, resp. příslušný daňový doklad, bude uložen v elektronickém archivu prodávající po dobu 3 let od jejího uzavření za účelem jejího úspěšného splnění a není přístupná třetím nezúčastněným stranám.</p><p>2.7. Prodávající je povinna poskytnout či dodat produkt, který si zákazník objednal a zákazník se zavazuje zaplatit prodávající kupní cenu produktu.</p><p>2.8. Zákazník je srozuměn s tím, že pro řádné užívání digitálních produktů a webinářů je třeba z jeho strany splnit technické požadavky– aktualizovaný software. V případě použití neaktualizovaného softwaru – internetového prohlížeče může být omezena funkcionalita.</p><p>2.9. Při zakoupení digitálních produktů bude obsah dodán jednorázově, vždy v nejnovější verzi. Spotřebitel nemá automatický nárok na verze, které vyjdou v budoucnu.</p><p>2. 10 Při zakoupení digitálních produktů nemá spotřebitel nárok na podporu, pokud není uvedeno jinak na prodejní stránce.</p><h3>3. Cena, způsob úhrady</h3><p>3.1. Cena produktu je uvedena na vybraném webovém rozhraní prodávající. Cena je vždy uvedena i na prodejním formuláři.</p><p>3.2. Prodávající vystaví ohledně plateb prováděných na základě smlouvy zákazníkovi daňový doklad – fakturu, který slouží jako doklad o zakoupení produktu. Prodávající je plátcem daně z přidané hodnoty.</p><p>3.3. Úhradu ceny můžete provést následujícími způsoby:</p><ol><li>a)  Bankovním převodem. Informace pro provedení platby Vám<p>zašleme v rámci potvrzení Objednávky na váš e-mail. V případě platby bankovním převodem je Celková cena splatná do 1 týdne.</p></li><li>b)  Kartou online. V takovém případě probíhá platba přes platební bránu Stripe, přičemž platba se řídí podmínkami této platební brány.</li></ol><p>3.4. Čísla platebních karet a hesla k elektronickému bankovnictví jsou zadávána pomocí zabezpečeného a důvěryhodného kanálu společnosti Stripe.</p><p>3.5. Využít můžete možností plateb, které jsou uvedeny v prodejním formuláři.</p><p>3.6. Platba je jednorázová.</p><p>3.7. Zákazník je povinen uhradit cenu společně s uvedením správného variabilního symbolu platby, jinak prodávající nebude schopna platbu identifikovat a poskytnout včas požadované plnění.</p><p>3.8. Kupní cena je splatná do 7 dnů od uzavření smlouvy (od data vystavení faktury), není-li uvedeno jinak, závazek zákazníka uhradit cenu za produkt je splněn okamžikem připsání příslušné částky na účet prodávající.</p><h3>4. Dodací podmínky</h3><p>4.1. U digitálních produktů se dodáním rozumí zaslání digitálních materiálů ze strany prodejce na emailovou adresu zákazníka uvedenou v prodejním formuláři, případně zasláním odkazu URL adresy.</p><p>4.2. Přístupové údaje, pokud jsou třeba (například v případě členství) poskytne prodávající zákazníkovi až po zaplacení celé kupní ceny, a to nejpozději do 3 dnů, není-li uvedeno jinak.</p><h3>5. Zabezpečení a ochrana autorských práv</h3><p>5.1. Přístupové údaje k produktům či na příslušnou URL adresu jsou určeny pouze pro osobní potřebu zákazníka. Přístup k uživatelskému účtu je zabezpečen uživatelským jménem a heslem. Zákazník je povinen zachovávat mlčenlivost ohledně informací nezbytných k přístupu do jeho uživatelského účtu k produktu či poskytnuté URL adrese. Prodávající nenese žádnou odpovědnost za zneužití uživatelského jména a hesla třetí osobou.</p><p>5.2. Produkty, které prodávající prostřednictvím webového rozhraní prodává, včetně jejich náplně, podléhají právní ochraně dle autorského práva. Jakékoliv jejich šíření nebo poskytování třetím osobám bez souhlasu autora je zakázáno. Oprávnění k výkonu práva autorské dílo užít může být zákazníkovi poskytnuto jen na základě licenční smlouvy. Zákazník odpovídá prodávajícímu za</p><p>újmu, kterou porušením práv na ochranu autorského díla způsobí.</p><h3>6. Odstoupení od smlouvy</h3><p>6.1. Odstoupení od smlouvy ze strany spotřebitele<br>Je-li kupující spotřebitelem, má právo v souladu s ustanovením § 1829 odst. 1 občanského zákoníku právo odstoupit od smlouvy ve lhůtě čtrnácti dnů od převzetí/dodání produktu a to bez udání důvodu a jakékoliv sankce. Toto právo neslouží jako způsob řešení reklamace zboží.</p><p>6.2. Rozhodnete-li se pro odstoupení v této lhůtě, prosím vás o dodržení níže uvedených podmínek:</p><ul><li>Nejpozději 14. den po převzetí produktu musí být prodávající odeslán projev vůle o odstoupení od smlouvy.</li><li>Informaci o odstoupení od kupní smlouvy odešlete prosím emailem na furtnekde@gmail.com spolu s uvedením čísla objednávky, jména a data nákupu.</li><li>Peníze za produkt Vám budou vráceny stejným způsobem, jako byly obdrženy a to do 14 dnů od odstoupení od smlouvy. Prodávající je oprávněna neprodleně po doručení odstoupení zákazníkovi deaktivovat a znemožnit přístup do členské sekce programu.<p>6.3. Odstoupení od smlouvy ze strany prodávající<br>Prodávající je oprávněna od kupní smlouvy odstoupit bez zbytečného odkladu, pokud zjistí, že druhá strana porušila smlouvu podstatným způsobem. Pro účely této smlouvy se za podstatné porušení této smlouvy považuje:</p></li></ul><ul><li>prodlení zákazníka s úhradou kupní ceny nebo dílčí úhrady (splátky) více jak 10 dnů po době splatnosti;</li><li>porušení povinností na ochranu autorského práva (čl.5 VOP) ze strany zákazníka.</li></ul><h3>7. Práva a povinnosti z vadného plnění</h3><p>7.1. Práva a povinnosti smluvních stran ohledně odpovědnosti prodávající za vady, tj. práv z vadného plnění, se řídí příslušnými obecně závaznými předpisy (zejména ustanoveními § 1914 až 1925, § 2099 až 2117 a § 2161 až 2174 občanského zákoníku).</p><p>7.2. Prodávající neodpovídá za závady, které mohou vzniknout zákazníku kvůli pomalému internetovému připojení kupujícího, neaktualizovanému internetovému prohlížeči či nenainstalovanému povinnému softwaru pro spuštění webináře či online produktu, které není schopen ovlivnit. Online vzdělávací produkty obsahují pouze návody a doporučení, prodávající rovněž neodpovídá za úspěch či neúspěch zákazníka při aplikaci v praxi.</p><h3>8. Vyloučení odpovědnosti</h3><p>8.1.Všechny digitální produkty a služby slouží pro vzdělávací a informační účely. Informace jsou pouze návody a doporučení. Prodávající nenese odpovědnost za úspěch či neúspěch při jejich aplikaci v praxi. Váš úspěch je závislý na řadě dalších faktorů, které nemohu ovlivnit, jako např. vašich dovedností, možností, znalostí, schopností, apod.</p><h3>9. Vyloučení odpovědnosti</h3><p>9.1. Data jsou zabezpečena a chráněna proti zneužití. Používáme je k realizaci celého obchodu, včetně nezbytných účetních operací, vystavení daňových dokladů, identifikaci vašich bezhotovostních plateb a pro komunikaci s vámi, tedy veškeré zákaznické administrativy a rovněž k marketingovým účelům. Tato data jsou ukládána v databázi s přísným zabezpečením proti zneužití a nejsou poskytována třetím stranám.</p><p>9.2. Na požádání vám podle možnosti obratem a písemně prodávající oznámí, zda a jaké osobní údaje má o vás zaznamenané. Pokud by navzdory našim snahám o správnost údajů a aktuálnost byly zaznamenány nesprávné informace, na požádání je opravíme.</p><h3>10. Souhlas se zpracováním osobních údajů</h3><p>10. Vyplněním prodejního formuláře zákazník souhlasí se zařazením jím vyplněných osobních údajů do databáze Marka Jandy, jakožto správce, a s jejich následným zpracováním prostřednictvím pro marketingové účely a obchodní sdělení prostřednictvím elektronických prostředků dle zákona č. 480/2004 Sb., a to na dobu do odvolání souhlasu.</p><p>Zároveň zákazník uděluje souhlas s tím, aby mu prodávající zasílal informace o připravovaných akcích a nabídce svých obchodních partnerů.</p><h3>11. Závěrečná ustanovení</h3><p>11.1. Tyto obchodní podmínky jsou zobrazeny na webových stránkách prodávajícÍ.</p><p>11.2. Stížnosti a připomínky Spotřebitele, které se týkají smluvního vztahu uzavřeného mezi prodávajícím a kupujícím vyřizuje prodávající, stížnosti může Spotřebitel uplatnit na<br>adrese furtnekde@gmail.com. Pokud je stížnost svým obsahem reklamací, bude stížnost vyřízena jako reklamace. Spotřebitelé se se svými stížnostmi mohou obracet rovněž na orgány dohledu a státního dozoru, Českou obchodní inspekci či Úřad pro ochranu osobních údajů.</p><p>11.3. Veškeré právní spory vzniklé v souvislosti s kupní smlouvou budou řešeny v občanském soudním řízení obecnými soudy České republiky.</p><p>11.4. Pokud vztah související s užitím webové stránky nebo právní vztah založený kupní smlouvou obsahuje mezinárodní (zahraniční) prvek, pak strany sjednávají, že vztah se řídí českým právem. Tímto nejsou dotčena práva spotřebitele vyplývající z obecně závazných právních předpisů.</p><p>11.5. Prodávající si vyhrazuje právo u vybraných produktů upravit další práva a povinnosti smluvních stran nad rámec těchto všeobecných obchodních podmínek. Tato pravidla budou vždy uvedena na webových stránkách příslušného produktu a mají přednost před ustanoveními OP.</p><p>11.6. Kupní smlouva včetně obchodních podmínek je archivována prodávající v elektronické podobě a není veřejně přístupná.</p><p>11.7. Toto aktuální znění všeobecných obchodních podmínek je platné a účinné od 1. února 2023.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    }
+   ]
+  },
+  {
+   "slug": "odber-balici-seznam",
+   "title": "Odběr: Balící seznam (long)",
+   "wpModified": "2025-05-16T09:41:35",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "STÁHNĚTE SI ZDARMA",
+     "heading": "Víme, co všechno sbalit na dovolenou s miminkem.",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Ať už se chystáte na zimní dovolenou v horách nebo letní prázdniny u moře.</p><p><strong>Náš balicí seznam vám pomůže zůstat v klidu a mít jistotu, že máte vše, co potřebujete.</strong></p><p>Rozdělený na zimní a letní verzi, ať už jedete na týden nebo na delší dobu. </p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Furt-nekde-ve-vzduchu-podcast-cover.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Stačí zadat váš e-mail a seznam vám hned pošleme. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": "form"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už žádný stres při balení!",
+     "heading": "Proč si stáhnout náš balicí seznam?",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Protože proč si to neulehčit?</h3><ul><li>Bez stresu - balení může být snadné, když máte vše pod kontrolou. U nás najdete seznam, který zahrnuje vše od oblečení, přes hygienické potřeby až po věci, které zabaví vaše dítě během cesty.</li><li>Rozdělení na sezóny - cestujete v zimě nebo v létě? Máme to přehledně rozdělené, takže vždy budete mít jistotu, že jste připraveni na jakékoliv počasí.</li><li>Osobní zkušenost - tento seznam jsme vytvořili na základě našich vlastních cest. Víme, co funguje, a co vás na cestách opravdu zachrání.</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/10/9.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "CO NA TO RODIČE, KTEŘÍ UŽ SEZNAM MAJÍ?",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Geniální věc, balíme podle toho na každou dovolenou!</h3><p>Chtěla jsem vám za seznam moc poděkovat, je opravdu super. Používáme ho už pár měsíců vždycky před odjezdem.</p><h3>– Hanka P.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už se na vás těšíme!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "staňte se součástí komunity cestovatelů",
+     "heading": "Přečtěte si každý týden 1 cestovací tip",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Na míru pro rodiče – krátký a užitečný tip přímo do vaší schránky. Tipy na výlety, zážitky, slevy, zajímavé akce i podpultové informace.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": null
+    }
+   ]
+  },
+  {
+   "slug": "odber-cestovaci-utery",
+   "title": "Odběr: Cestovací úterý (short)",
+   "wpModified": "2026-09-10T20:58:13",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "staňte se součástí komunity cestovatelů",
+     "heading": "KAŽDÉ ÚTERÝ 1 cestovací tip do vaší schránky",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Na míru pro rodiče – krátký a užitečný tip přímo do vaší schránky. Tipy na výlety, zážitky, slevy, zajímavé akce i podpultové informace.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_4024-scaled.jpeg",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": "form"
+    }
+   ]
+  },
+  {
+   "slug": "odber-cestovani-s-detmi-webinar-short",
+   "title": "Odběr: Cestování s dětmi webinář (short)",
+   "wpModified": "2025-06-01T17:41:01",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "tohle léto patří zážitkům!",
+     "heading": "jak začít cestovat s malými dětmi?",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Jaké má cestování benefity pro vás i pro dítě, jak vybrat první destinaci i tipy, kam jsme poprvé vyrazili my. Stačí zadat e-mail a webinář vám hned přijde – zdarma.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_4024-scaled.jpeg",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": false,
+     "withMessage": false,
+     "buttonLabel": "to chci vědět",
+     "anchor": "form"
+    }
+   ]
+  },
+  {
+   "slug": "odber-e-book",
+   "title": "Odběr: E-book",
+   "wpModified": "2026-05-06T16:03:37",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "E-BOOK ZDARMA",
+     "heading": "10 chyb při létání s dětmi, které vás stojí nervy i peníze",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>V ebooku vám ukážeme:</p><p>✔ 10 nejčastějších chyb, které rodiče dělají</p><p>✔ konkrétní tipy na hračky do letadla </p><p>✔ i návod, jak dítě správně obléknout </p><p>Zadejte e-mail a ebook vám hned pošleme. </p><h6><em>Zadáním e-mailu získáte zdarma e-book „Nejčastější chyby při létání s dětmi &amp; vychytávky do letadla“ a zároveň souhlasíte se zařazením do e-mailové databáze Furt někde. Budeme vám posílat praktické tipy k cestování s dětmi, novinky a občas také nabídky našich produktů. Z odběru se můžete kdykoli odhlásit jedním kliknutím v patičce každého e-mailu. </em></h6>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2025/12/Pink-Purple-Gradient-Ebook-Workbook.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "CHCI E-BOOK ZDARMA",
+     "anchor": "form"
+    }
+   ]
+  },
+  {
+   "slug": "odber-podcast",
+   "title": "Odběr: Podcast (long)",
+   "wpModified": "2024-11-26T16:44:44",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "poslechněte si",
+     "heading": "tajná podcastová série zdarma",
+     "buttons": [
+      {
+       "label": "TO MĚ ZAJÍMÁ",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p><strong>Jak létat s malými dětmi bez stresu? </strong></p><p>Poslechněte si, jaké jsou nejčastější chyby při létání s malými dětmi, které vás můžou stát nejen peníze, ale i nervy. </p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/fn-podcast.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Stačí zadat váš e-mail a pošleme vám odkaz na tajný podcast. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": "form"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "ještě váháte?",
+     "heading": "Proč si podcast poslechnout?",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Pomůže vám letět v klidu.</h3><ul><li>Budete přesně vědět, na co si dát pozor a jak si létání s dětmi usnadnit.</li><li>Najdete v něm spoustu praktických tipů a našich zkušeností.</li><li>Díky audio formátu si ho můžete pustit do uší pohodlně a kdykoli - třeba při procházce s kočárkem, nebo při večerním uspávání.</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/10/3.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "jak to funguje?",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Zadáte e-mail, přijde vám tajný odkaz do podcastové aplikace a můžete poslouchat.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už se na vás těšíme!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "záskejte sérii podcastů zdarma",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Stačí zadat vaše jméno a e-mail a odkaz na tajnou podcastovou sérii vám přijde za chviličku do schránky. Už dnes můžete vědět, co v letadle NEDĚLAT! </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": null
+    }
+   ]
+  },
+  {
+   "slug": "odber-vip-sluzba",
+   "title": "Odběr: VIP služba (short)",
+   "wpModified": "2024-11-26T16:46:38",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "buďte u toho první!",
+     "heading": "chcete naplánovat dovolenou na míru?",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Tuto VIP službu budeme spouštět na začátku roku 2025 ve velmi omezeném množství. Pokud chcete mít jistotu, že si stihnete rezervovat místo, nechte nám svůj e-mail, dáme vám vědět mezi prvními.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_4024-scaled.jpeg",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "dejte mi prosím vědět",
+     "anchor": "form"
+    }
+   ]
+  },
+  {
+   "slug": "odber-webinar-cesto-s-detmi",
+   "title": "Odběr: Webinář (cesto s dětmi)",
+   "wpModified": "2025-05-18T22:41:02",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "poslechněte si",
+     "heading": "Chcete vyrazit na dovolenou?",
+     "buttons": [
+      {
+       "label": "TO MĚ ZAJÍMÁ",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Chystáte se poprvé na dovolenou s dítětem?</p><p>Tenhle webinář vám pomůže začít se těšit, ne stresovat.</p><p>Jak si vybrat ideální destinaci, zvládnout plánování v klidu<br>a překonat obavy, které má (skoro) každý rodič.</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/fn-podcast.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Zadejte svůj e-mail a pošleme vám webinář rovnou do schránky.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": "form"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "ještě váháte?",
+     "heading": "Víme, jaké to je – když nevíte, co všechno vlastně nevíte.",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>První cesta s dítětem může být výzva… ale taky skvělý začátek něčeho, co vás bude bavit.</h3><ul><li>Ukážeme, jaké benefity má cestování pro děti i pro vás</li><li>Poradíme, jak si vybrat destinaci podle věku miminka/batolete</li><li>Sdílíme, jak to vypadalo, když jsme se na cestu vydaly poprvé sam</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/10/3.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "jak to funguje?",
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Zadáte e-mail, přijde vám tajný odkaz do podcastové aplikace a můžete poslouchat.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už se na vás těšíme!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "záskejte sérii podcastů zdarma",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Stačí zadat vaše jméno a e-mail a odkaz na tajnou podcastovou sérii vám přijde za chviličku do schránky. Už dnes můžete vědět, co v letadle NEDĚLAT! </p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "leadForm",
+     "askName": true,
+     "withMessage": false,
+     "buttonLabel": "ODEBÍRAT",
+     "anchor": null
+    }
+   ]
+  },
+  {
+   "slug": "planovani-dovolene",
+   "title": "Plánování dovolené",
+   "wpModified": "2026-06-06T14:20:58",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "UNIKÁTNÍ ONLINE KURZ PRO RODINY S MALÝMI DĚTMI",
+     "heading": "Naplánujte rodinnou dovolenou ZA jeden večer",
+     "buttons": [
+      {
+       "label": "POTŘEBUJU DOVOLENOU",
+       "href": "#predstavujeme"
+      }
+     ],
+     "cards": [],
+     "body": "<p>V tomto kurzu vás provedeme krok za krokem celým procesem plánování dovolené. Ukážeme vám, jak vybíráme destinace, hledáme letenky, vybíráme ubytování a vyhýbáme se chybám, které rodiny stojí tisíce korun.</p><p>Na konci nebudete mít jen spoustu informací. Budete mít konkrétní plán své další dovolené.</p><p>⭐⭐⭐⭐⭐  Našim kurzům věří už více než 300 rodičů. </p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "proč si naplánovat dovolenou sami?",
+     "heading": "Jedna správně naplánovaná dovolená vám může vrátit cenu kurzu několikanásobně",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Rodinná dovolená dnes běžně stojí desítky tisíc korun.</p><p>Stačí špatně vybraný hotel, nevýhodné letenky nebo zbytečné služby navíc a snadno utratíte mnohem víc, než bylo potřeba.</p><p>Ukážeme vám, jak plánujeme cesty my a kde nejčastěji ušetřit bez kompromisů.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "S námi to zvládnete za chvíli.",
+     "buttons": [],
+     "cards": [],
+     "body": "<p><strong>7 video modulů plných konkrétních a osvědčených návodů. </strong></p><p><strong>Pouze pro omezený počet účastníků, protože jako bonus získáte i naši individuální podporu – zdarma vám pomůžeme s detailním výběrem.  </strong></p><p>💭 Umět si naplánovat dovolenou přesně podle sebe, je za nás s dítětem nejvíc. <strong>Víc než kdy dřív totiž chcete být flexibilní.</strong> Naučíme vás přesně, jak na to. </p><p>✔️ Ušetříte, protože neplatíte žádnou třetí stranu. Za ušetřené peníze si třeba můžete naplánovat ještě jednu dovolenou! 😀</p><p>✔️ <strong>Cena kurzu s první dovolenou mnohonásobně vrátí zpátky. </strong></p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/Snimek-obrazovky-2024-05-08-v-17.55.58.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "pomohli jsme více než 300+ rodičům",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Cena kurzu se vám s první dovolenou vrátí zpátky. </p><p><em>‚‚Moc mě bavilo, že jsem dovolenou podle návodu zvládla naplánovat za jeden večer. A všechno vyšlo skvěle!’’</em></p><h3>— KLÁRA Č.</h3>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "NEMUSÍTE SE PŘIZPŮSOBIT",
+     "heading": "Dovolená nemusí být podle cestovky. Může být podle vás.",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Už žádné lety v nesmyslné noční hodiny, které nemůžete ovlivnit. Reklamace pokojů, které jste si nevybrali. Program v časy, které se vám vůbec nehodí.</p><p>NE. Pohoda, klid a všechno podle vás. Přesně proto si většinu cest plánujeme sami.</p><p>Díky tomu máme vše podle našich představ, nemusíme dělat zbytečné kompromisy a často ještě ušetříme.</p><p>✅ Vyberete si přesně to, co vyhovuje vaší rodině</p><p>✅ Neplatíte za služby, které nevyužijete</p><p>✅ Máte větší flexibilitu před cestou i během ní</p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_4024-scaled.jpeg",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "individuální cestování",
+     "heading": "Základ dovolené naplánujete za 3 hodiny",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Nemusíte mít vybranou destinaci ani termín.</p><p>Stačí projít naši roadmapu a během jednoho odpoledne si ujasníte:</p><p>✅ kam chcete jet<br>✅ jaký rozpočet dává smysl<br>✅ které varianty připadají v úvahu<br>✅ jaké ubytování hledat<br>✅ na co si dát pozor<br>✅ co ještě ověřit před rezervací</p><p>A přesně tuto roadmapu získáte jako součást kurzu.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "všechno vás naučíme. krok za krokem.",
+     "heading": "VŠECHNY INFORMACE NA JEDNOM MÍSTĚ",
+     "buttons": [
+      {
+       "label": "to mě zajímá",
+       "href": "#form"
+      }
+     ],
+     "cards": [],
+     "body": "<p>Už nemusíte hledat odpovědi v desítkách článků, videí a diskuzí.</p><p>Vše jsme dali dohromady do jednoho systému, podle kterého plánujeme naše vlastní cesty.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "ČÁST 1",
+     "heading": "Plánování",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": "ČÁST 2 + 3",
+       "title": "Doprava",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/2.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<ul><li>Výhody a nevýhody létání s dítětem</li><li>Jak vybrat vhodné a výhodné letenky?</li><li>Jak je v praxi hledáme my?</li><li>Jak si zařídit pojištění?</li><li>Tipy na dopravu vlastním autem - výhody a nevýhody</li><li>Co všechno potřebujete vědět při půjčování auta - jak ušetřit, jak vybrat půjčovnu, na co si dát pozor.</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 4 + 5",
+       "title": "Ubytování a balení",
+       "image": null,
+       "link": null,
+       "body": "<ul><li>Jak vybrat nejvhodnější ubytování? Kdy zvolit hotel a kdy ubytování v soukromí?</li><li>Jak ušetřit? A na co si dát pozor?</li><li>Co můžete mít s sebou a co opravdu musíte nechat doma?</li><li>Jaké oblečení zvolit?</li><li>A jaké hračky se nám osvědčily?</li></ul>"
+      },
+      {
+       "eyebrow": "ČÁST 6 + 7",
+       "title": "Tipy z praxe + jak ušetřit",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/Navrh-bez-nazvu-12.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<ul><li>Nejčastější drahé chyby</li><li>Slevové kódy od našich partnerů, abyste ušetřili ještě víc.</li><li>Jak nepřeplatit letenky</li><li>Jak šetřit na ubytování</li></ul>"
+      }
+     ],
+     "body": "<p>Příprava je nesmírně důležitá, a tak ji také věnujeme dostatek času.</p><ul><li>Jak si stanovit rozpočet?</li><li>Podle čeho se rozhodnout, kdy už s malým dítětem vyrazit?</li><li>Jak je to s cestovními doklady?</li><li>Co doporučujeme konzultovat s pediatrem?</li></ul>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/VZDY-PO-RUCE-1.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "ověřené informace, které vám ušetří spoustu peněz",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "možnost se na cokoli doptat individuálně",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "pravidelné soutěže o cestovací dárky",
+       "image": null,
+       "link": null,
+       "body": ""
+      },
+      {
+       "eyebrow": null,
+       "title": "ekluzivní slevy, se kterými ušetříte",
+       "image": null,
+       "link": null,
+       "body": ""
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": "NEJSTE NA TO SAMI",
+     "buttons": [],
+     "cards": [],
+     "body": "<h4><strong>Když si nebudete jistí výběrem destinace, letenek nebo ubytování, můžete se obrátit na naši komunitu.<br></strong><strong>Nemusíte všechno řešit metodou pokus–omyl.</strong></h4>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "nezapomeňte",
+     "heading": "jsme v tom s vámi!",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Uzavřená skupina",
+       "image": null,
+       "link": null,
+       "body": "<p>Ptejte se na cokoliv, co během plánování řešíte.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Tipy na letenky",
+       "image": null,
+       "link": null,
+       "body": "<p>Dáme vám vědět, když narazíme na zajímavé ceny.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Bonusy a slevy",
+       "image": null,
+       "link": null,
+       "body": "<p>Pravidelně sdílíme tipy a výhody od partnerů.</p>"
+      }
+     ],
+     "body": "",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2024/11/VZDY-PO-RUCE-1.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<h3>Začněte plánovat svou další dovolenou ještě dnes. </h3><h5>Za pár hodin můžete mít jasno:<br>✅ kam pojedete<br>✅ kolik vás to bude stát<br>✅ kde budete bydlet<br>✅ jak se tam dostanete<br>✅ na co si dát pozor<br>Bez chaosu. Bez nekonečného hledání. Bez pocitu, že jste na něco zapomněli.</h5><h3>nejlepší cena</h3><ul><li>Okamžitý přístup do kurzu</li><li>Kompletní systém úro naplánování vaší dovolené</li><li>Naše přímá podpora - kdykoli nám můžete napsat a doptat se na individuální věci.</li><li>Přístup na rok, nebo déle za zvýhodněnou cenu.</li><li>Koupí také získáte zážitky! Nenecháte si je vzít, protože budete vědět, že to zvládnete. S přehledem.</li></ul>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "fapiForm",
+     "anchor": "form",
+     "formId": "5c623259-39db-47a0-ab60-3e75b9a8ddb8"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "stovky rodičů nám věří",
+     "heading": "NAPLÁNUJTE SI VYSNĚNOU DOVOLENOU!",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "— Barbora J.",
+       "image": null,
+       "link": null,
+       "body": "<p>Váš kurz je nejlepší investice co se týče informovanosti!!! Děkuji.</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— Anna",
+       "image": null,
+       "link": null,
+       "body": "<p>Chtěla jsem moc poděkovat za váš kurz, opravdu to člověka podpoří! 👏 Let jsme zvládly naprosto bez problémů i díky vašim radám. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "— LUCIE H.",
+       "image": null,
+       "link": null,
+       "body": "<p>Kurz je nabitý informacemi, které ocení každý rodič, který se chystá na let s dítětem. Samostatně bych se k těmto informacím snažila dopátrat hodiny, v kurzu se mi navíc líbí i dostatek osobních zkušeností. </p>"
+      }
+     ],
+     "body": "<p>Takovéhle zprávy nám vždycky udělají největší radost!</p>",
+     "image": null,
+     "gallery": [],
+     "style": "testimonials"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "CO BUDE DÁL?",
+     "heading": "PŘÍSTUP ZÍSKÁTE IHNED",
+     "buttons": [
+      {
+       "label": "JDU DO TOHO",
+       "href": "#form"
+      }
+     ],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "Zaplatíte",
+       "image": null,
+       "link": null,
+       "body": "<p>Doporučujeme kartou nebo přes Apple Pay – objednávka je v tu chvíli zaplacená ihned. </p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Pošleme vám e-mail",
+       "image": null,
+       "link": null,
+       "body": "<p>Pak už od nás dostanete e-mail, ve kterém najdete i odkaz do kurzu,</p>"
+      },
+      {
+       "eyebrow": null,
+       "title": "Můžete se přihlásit",
+       "image": null,
+       "link": null,
+       "body": "<p>Založíte si svůj účet a hned máte přístup k veškerému obsahu. Těšíme se na vás! </p>"
+      }
+     ],
+     "body": "",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "section",
+     "eyebrow": "už se na vás těšíme!",
+     "heading": "Jsme Tereza, Marek a Ben",
+     "buttons": [],
+     "cards": [
+      {
+       "eyebrow": null,
+       "title": "MOHLI JSTE NÁS VIDĚT:",
+       "image": {
+        "src": "https://furtnekde.cz/wp-content/uploads/2024/10/1-1.png",
+        "alt": ""
+       },
+       "link": null,
+       "body": "<p><img src=\"https://furtnekde.cz/wp-content/uploads/2024/10/2-1.png\" alt=\"\"></p>"
+      }
+     ],
+     "body": "<p>Vždycky jsem milovali cestování a snažili se toho vidět co nejvíc. O víkendu byste nás našli na vyhlídce u letiště. A jeden z nás má dokonce i vystudovanou leteckou dopravu.</p><p>No a když se měl narodit Ben, slyšeli jsme, že</p><p>…je dobře, že jsme toho viděli dost, když to ještě šlo,</p><p>…nám to teď na pár let končí a už se nikam nepodíváme.</p><p>Nedalo nám to. Pomalu jsme to začali zkoušet. Ani jsme nemrkli a měli jsme za sebou víc než 10 letů. A než oslavil Ben první narozeniny, bylo jich lehce přes 20. A zážitků, že to ani nespočítáme. Teď s nimi chceme pomoct i vám. Protože čas letí a ty cestovací vzpomínky vám nikdo nevezme.</p>",
+     "image": null,
+     "gallery": [],
+     "style": "default"
+    },
+    {
+     "blockType": "faq",
+     "heading": "otázky? máme odpovědi",
+     "items": [
+      {
+       "question": "Pro koho se kurz hodí?",
+       "answer": "Pro všechny rodiče, co chtějí začít cestovat sami, bez cestovky. Ať už to je do zahraničí, po České republice, na prodloužený víkend, nebo na měsíční dovolenou."
+      },
+      {
+       "question": "Je to jen pro rodiče?",
+       "answer": "Z tipů a návodů, které vám ukážeme může benefitovat každý, nicméně cestování s miminkem a malým dítětem má svá specifika a právě na ta se také zaměřujeme."
+      },
+      {
+       "question": "Co když budu mít doplňující otázky?",
+       "answer": "I na to jsme mysleli a proto je v kurzu také uzavřená skupina, kde se nás můžete na cokoli doptat. Rádi vás nasměrujeme a poradíme."
+      },
+      {
+       "question": "Kdy dostanu přístupové údaje",
+       "answer": "Přístupové údaje vám přijdou do e-mailu nejpozději do 24 hodin od zaplacení, zpravidla to ale bývá dříve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "restaurace-runway-sleva",
+   "title": "QR kod Runway",
+   "wpModified": "2025-10-31T18:14:45",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": "PŘÍMO PRO VÁS",
+     "heading": "20 % sleva do restaurace runway",
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Získali jsme pro vás 20% slevu do restaurace Runway na pražském letišti. Uložte si QR kód a ukažte ho u pokladny. Sleva se vám automaticky načte. Dobrou chuť! 🙂 </p>",
+     "image": {
+      "src": "https://furtnekde.cz/wp-content/uploads/2025/10/MCI_STR_Influ_Jsme_furt_nekde-1-1-scaled.png",
+      "alt": ""
+     },
+     "gallery": [],
+     "style": "hero"
+    }
+   ]
+  },
+  {
+   "slug": "zasady-cookies-eu",
+   "title": "Zásady cookies (EU)",
+   "wpModified": "2026-06-07T18:24:55",
+   "layout": [
+    {
+     "blockType": "section",
+     "eyebrow": null,
+     "heading": null,
+     "buttons": [],
+     "cards": [],
+     "body": "<p>Tyto Zásady cookies byly naposledy aktualizovány 7. 6. 2026 a vztahují se na občany a osoby s trvalým pobytem v Evropském hospodářském prostoru. 1. Úvod Naše webové stránky https://furtnekde.cz (dále jen „web“) používají cookies a další související technologie (pro usnadnění jsou všechny technologie označovány jako „cookies“). Cookies také vkládají třetí strany, které jsme zapojili. V níže uvedeném dokumentu vás informujeme o používání cookies na našem webu. 2. Co jsou soubory cookies? Soubor cookie je malý jednoduchý soubor, který je odeslán spolu se stránkami tohoto webu a uložen prohlížečem na pevný disk počítače nebo jiného zařízení. Informace v nich uložené mohou být vráceny našim serverům nebo serverům příslušných třetích stran během následné návštěvy. 3. Co jsou skripty? Skript je část programového kódu, který slouží k tomu, aby naše webové stránky fungovaly správně a interaktivně. Tento kód je spuštěn na našem serveru nebo na vašem zařízení. 4. Co je to webový maják? Webový maják (nebo pixelová značka) je malý, neviditelný kus textu nebo obrázku na webu, který se používá ke sledování provozu na webu. Za tímto účelem jsou různá data o vás ukládána pomocí webových majáků. 5. Cookies 5.1 Technické nebo funkční soubory cookies Některé soubory cookies zajišťují, že určité části webu fungují správně a že vaše uživatelské preference zůstávají známé. Umístěním funkčních souborů cookies usnadňujeme návštěvu našich webových stránek. Tímto způsobem nemusíte při návštěvě našich webových stránek opakovaně zadávat stejné informace a například položky zůstanou v nákupním košíku, dokud nezaplatíte. Tyto cookies můžeme umístit bez vašeho souhlasu. 5.2 Statistické cookies Statistické soubory cookies využíváme k optimalizaci webových stránek pro naše uživatele. Díky těmto statistickým cookies získáváme přehled o používání našich webových stránek. Žádáme vás o povolení k ukládání statistických souborů cookies. 5.3 Marketingové/Sledovací cookies Marketingové/sledovací cookies jsou soubory cookies nebo jakákoli jiná forma místního úložiště, které se používají k vytváření uživatelských profilů k zobrazování reklamy nebo ke sledování uživatele na tomto webu nebo na několika webech pro podobné marketingové účely. 5.4 Tlačítka sociálních médií Na naše webové stránky jsme zahrnuli obsah od Facebook, Instagram a TikTok k propagaci webových stránek (např. „like“, „pin“) nebo sdílení (např. „tweetování“) na sociálních sítích jako Facebook, Instagram a TikTok. Tento obsah je vložen s kódem odvozeným z Facebook, Instagram a TikTok a umísťuje soubory cookie. Tento obsah může ukládat a zpracovávat určité informace pro personalizovanou reklamu. Přečtěte si prohlášení o ochraně osobních údajů těchto sociálních sítí (které se mohou pravidelně měnit) a přečtěte si, co dělají s vašimi (osobními) údaji, které zpracovávají pomocí těchto souborů cookies. Získaná data jsou v maximální možné míře anonymizována. Facebook, Instagram a TikTok se nacházejí ve Spojených státech. 6. Umístěné cookies Ostatní Účel čekající na zjištění Consent to service ostatní Užívání Sdílení údajů Sdílení údajů čeká na zjištění Účel čekající na zjištění Název e_globals Expirace Funkce Název elementor Expirace Funkce Název bulkSecret Expirace Funkce Název e_kit-elements-defaults Expirace Funkce Název pys_advanced_form_data Expirace Funkce Název wp-settings-1 Expirace Funkce Název wp-settings-time-1 Expirace Funkce Název _ga Expirace Funkce Název pys_start_session Expirace Funkce Název pys_first_visit Expirace Funkce Název pysTrafficSource Expirace Funkce Název pys_landing_page Expirace Funkce Název last_pysTrafficSource Expirace Funkce Název last_pys_landing_page Expirace Funkce Název _fbp Expirace Funkce Název pys_session_limit Expirace Funkce Název _ga_S84Y6P3W75 Expirace Funkce Název wordpress_test_cookie Expirace Funkce Název wordpress_logged_in_6bfeb7d1a4397e90f819dce78f0a431b Expirace Funkce Název lastExternalReferrer Expirace Funkce Název formLastVisit_965e17d4-444d-46df-8087-ca5908b95635 Expirace Funkce Název lastExternalReferrerTime Expirace Funkce Název formLastVisit_3d01f535-0967-44a6-b1d4-d7fea2b9f717 Expirace Funkce Název topicsLastReferenceTime Expirace Funkce Název wpEmojiSettingsSupports Expirace Funkce Název __stripe_mid Expirace Funkce Název wp-settings-2 Expirace Funkce Název wp-settings-time-2 Expirace Funkce 7. Souhlas Když poprvé navštívíte náš web, ukážeme vám vyskakovací okno s vysvětlením o cookies. Jakmile kliknete na \"Uložit předvolby\", vyjadřujete svůj souhlas s používáním kategorií souborů cookies a doplňků popsaných ve vyskakovacím okně a v těchto Zásadách cookies. Používání cookies můžete zakázat pomocí svého prohlížeče, ale mějte na paměti, že naše webové stránky již nemusí fungovat správně. 7.1 Správa nastavení souhlasu Zásady cookies jste načetli bez podpory javascriptu. Na AMP můžete použít tlačítko Spravovat souhlas ve spodní části stránky. 8. Povolení/zakázání a odstranění cookies Pomocí internetového prohlížeče můžete automaticky nebo ručně mazat soubory cookies. Můžete také určit, že některé soubory cookies nemusí být umístěny. Další možností je změnit nastavení internetového prohlížeče tak, aby se vám při každém uložení souboru cookies zobrazila zpráva. Další informace o těchto možnostech naleznete v Nápovědě vašeho prohlížeče. Vezměte prosím na vědomí, že náš web nemusí fungovat správně, pokud jsou deaktivovány všechny cookies. Pokud cookies smažete ve svém prohlížeči, budou znovu umístěny po vašem souhlasu, když znovu navštívíte naše webové stránky. 9. Vaše práva týkající se osobních údajů Pokud jde o vaše osobní údaje, máte následující práva: Máte právo vědět, proč jsou vaše osobní údaje potřebné, co se s nimi stane a jak dlouho budou uchovány. Právo na přístup: Máte právo na přístup k vašim osobním údajům, které jsou nám známy. Právo na opravu: Máte právo doplnit, opravit, odstranit nebo zablokovat vaše osobní údaje, kdykoli budete chtít. Pokud nám udělíte souhlas se zpracováním vašich údajů, máte právo tento souhlas odvolat a nechat vaše osobní údaje smazat. Právo na přenos vašich údajů: Máte právo vyžádat si od správce všechny vaše osobní údaje a v celém rozsahu je předat jinému správci. Právo na námitku: proti zpracování vašich údajů můžete namítat. Řídíme se tím, pokud neexistují oprávněné důvody ke zpracování. Pro uplatnění těchto práv nás prosím kontaktujte. Kontaktní údaje najdete ve spodní části těchto Zásad používání souborů cookies. Máte-li stížnost na to, jak nakládáme s vašimi údaji, rádi bychom se o tom dozvěděli, ale máte také právo podat stížnost kontrolnímu orgánu (Úřadu pro ochranu osobních údajů). 10. Kontaktní údaje V případě dotazů nebo komentářů ohledně našich zásad týkajících se souborů cookies a tohoto prohlášení nás prosím kontaktujte pomocí následujících kontaktních údajů: Marek Janda Pod Strání 2162/23, Praha 10 Česká republika Web: https://furtnekde.cz E-mail: furtnekde@ex.comgmail.com Tyto Zásady cookies byly synchronizovány s cookiedatabase.org dne (dosud nesynchronizováno)</p>",
+     "image": null,
+     "gallery": [],
+     "style": "hero"
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "slug": "jak-koupit-letenku-s-miminkem-a-nezblaznit-se-z-toho",
+   "title": "Jak koupit letenku s miminkem (a nezbláznit se z toho)",
+   "excerpt": "Cestovní pojištění – jedna z věcí, bez které bychom jednoduše neodjeli. A pokud cestujete s malými dětmi, je potřeba o pojištění přemýšlet ještě více. Jak tedy vybrat to správné cestovní pojištění?",
+   "publishedAt": "2025-07-05T23:20:49",
+   "categories": [],
+   "image": {
+    "src": "https://furtnekde.cz/wp-content/uploads/2025/01/pojisteni-.png",
+    "alt": "Jak koupit letenku s miminkem (a nezbláznit se z toho)"
+   },
+   "body": "<h2><strong>Jak koupit letenku pro miminko – krok za krokem</strong></h2>\n\n<p>Při rezervaci letenky si nejprve zvolíte počet cestujících. Většina systémů má možnost „Dospělý + Infant“ (děti do 2 let).</p>\n<p><strong>Možnosti:</strong></p>\n<ul>\n<li>\n<p><strong>Infant bez sedadla (na klíně):</strong> dítě cestuje na klíně rodiče. Obvykle platíte jen 10 % ceny letenky pro dospělého.</p>\n</li>\n<li>\n<p><strong>Infant s vlastním sedadlem:</strong> doporučuje se u delších letů nebo pokud chcete využít autosedačku. V tomto případě zaplatíte cenu jako za dítě (někdy snížená, jindy plná cena).</p>\n</li>\n</ul>\n<h2><strong>Ceny a poplatky – kolik stojí letenka pro miminko?</strong></h2>\n<p>U klasických aerolinek (např. Lufthansa, Emirates) zaplatíte za infant bez sedadla zpravidla 10 % ceny dospělého + poplatky.</p>\n<p>U nízkonákladových společností (např. Ryanair, Wizz Air):</p>\n<ul>\n<li>\n<p>Fixní poplatek (např. u Ryanairu kolem 30 € za jeden směr).</p>\n</li>\n<li>\n<p>Infant nemá nárok na kabinové zavazadlo – jen rodič může vzít navíc přebalovací tašku.</p>\n</li>\n</ul>\n<p><strong>Pozor:</strong> u některých aerolinek může být dražší přidat miminko dodatečně po zakoupení letenky. Vždy je nejlepší to udělat rovnou.</p>\n\n<h2><strong>Co při rezervaci nezapomenout zadat?</strong></h2>\n<ul>\n<li>\n<p>Celé jméno dítěte dle pasu.</p>\n</li>\n<li>\n<p>Datum narození (rozhodující pro tarif).</p>\n</li>\n<li>\n<p>Pohlaví (většina systémů vyžaduje).</p>\n</li>\n<li>\n<p>Cestovní doklad – některé aerolinky chtějí číslo pasu již při rezervaci, jiné až při check-inu.</p>\n</li>\n</ul>\n<p>Pokud chcete bassinet (dětskou postýlku v letadle), napište požadavek do poznámky, nebo kontaktujte aerolinku telefonicky.</p>\n\n<h2><strong>Výběr místa v letadle – co je nejlepší pro rodiče s miminkem?</strong></h2>\n<ul>\n<li>\n<p>Nejvíce místa bývá v první řadě (tzv. bulkhead seats).</p>\n</li>\n<li>\n<p>Některé aerolinky umožňují rezervaci míst s možností připevnění dětské postýlky – nutno rezervovat předem.</p>\n</li>\n<li>\n<p>Zvažte: u okna je více soukromí, u uličky snazší přístup na toaletu.</p>\n</li>\n</ul>\n<p>U některých dopravců může být výběr místa zpoplatněn i pro infanty – u jiných ho dostanete zdarma při včasné rezervaci.</p>\n\n<h2><strong>Potřebujete i letenku zpáteční?</strong></h2>\n<p>Ano – i když miminko necestuje s vlastním sedadlem, musí mít zpáteční letenku. Letenky pro infanty není možné koupit „na půl“.</p>\n<p>Pokud ještě nemáte pas, většina rezervačních systémů umožňuje uvést jen jméno a datum narození a doplnit údaje později (před odletem).</p>\n\n<h2><strong>Nejčastější chyby při koupi letenky pro dítě (a jak se jim vyhnout)</strong></h2>\n<ul>\n<li>\n<p>Nesprávně zadané údaje (např. chybné datum narození).</p>\n</li>\n<li>\n<p>Nepřidání dítěte hned při koupi letenky.</p>\n</li>\n<li>\n<p>Neověření podmínek aerolinky – každá má jiná pravidla pro zavazadla nebo sedačky.</p>\n</li>\n<li>\n<p>Rezervace až na poslední chvíli – nemusí zbýt vhodná místa.<br><br></p>\n</li>\n</ul>\n<h2><strong>Doporučení podle reálných zkušeností</strong></h2>\n<blockquote>\n<p>„Na první let jsme kupovali letenky přes Letušku a nešlo přidat dítě online – volali jsme tam a ochotně pomohli. Doporučuji volat, pokud něco nejde.“</p>\n</blockquote>\n<blockquote>\n<p>„U Emirates jsme měli bassinet zdarma, ale museli jsme ho rezervovat 3 týdny dopředu. Jinak není zaručený.“</p>\n</blockquote>\n<blockquote>\n<p>„Na krátký let do Itálie jsme sice vzali infant bez sedadla, ale zpětně bych u delšího letu zvažovala vlastní sedačku – miminko se víc vyspí a máte víc svobody.“</p>\n\n</blockquote>\n<h2><strong>Často kladené otázky (FAQ)</strong></h2>\n<p><strong>Může miminko letět bez pasu?</strong><br>Ne. I miminko musí mít vlastní pas nebo občanku (v rámci Schengenu).</p>\n<p><strong>Má infant nárok na zavazadlo?</strong><br>Většinou ne, ale rodiče mohou mít přebalovací tašku navíc. U některých aerolinek je možné zdarma odbavit kočárek nebo autosedačku.</p>\n<p><strong>Potřebuje infant vlastní sedadlo?</strong><br>Ne, pokud mu ho nezakoupíte. Ale u delších letů se to vyplatí.</p>\n<p><strong>Kdy je nejlepší rezervovat letenku?</strong><br>Co nejdříve – ceny jsou nižší a máte větší šanci na dobrá místa.</p>"
+  },
+  {
+   "slug": "10-nejcastejsich-chyb-pri-letani-s-miminkem",
+   "title": "10 nejčastějších chyb při létání s miminkem",
+   "excerpt": "Prozradíme vám 10 nejčastějších chyb, které se při létání s miminkem rodiče dopouští. Díky tomu je vy už neuděláte.",
+   "publishedAt": "2025-01-16T06:40:39",
+   "categories": [],
+   "image": {
+    "src": "https://furtnekde.cz/wp-content/uploads/2025/01/nejcastejsi-chyby.png",
+    "alt": "10 nejčastějších chyb při létání s miminkem"
+   },
+   "body": "<p>Létání s miminkem může být, hlavně poprvé, nesmírně náročné. Řešíte věci, které jste nikdy dřív neřešili a za chvíli vám z toho jde hlava kolem. Možná by bylo lepší s tím letem ještě počkat, co? </p>\n\n\n\n<p>Tak to teda ne! Nenechte se připravit o zážitky. Prozradíme vám 10 nejčastějších chyb, které se při létání s miminkem rodiče dopouští. Díky tomu je vy už neuděláte. </p>\n\n\n\n<p>Tak jdeme na to. </p>\n\n\n\n<p><strong>1) Nekupujete letenku přes web aerolinky </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Tohle je snad úplně nejdůležitější. VŽDYCKY kupujte letenku přímo přes web aerolinky. Ve chvíli, kdy se cokoli pokazí, nebo budete chtít něco změnit, chcete to řešit přímo s aerolinkou a ne přes třetí stranu. S tou se totiž aerolinka často bavit nebude. No a s vámi se zase nebude bavit ten prostředník. A všichni víme, že ten příběh skončí špatně. </p>\n\n\n\n<p><strong>2) Nezjistíte si, co všechno můžete převézt </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Můžete si vzít kočárke s korbou? Sporťák? A co autosedačku, už je to moc? Nebo snad chcete převézt cestovní postýlku? </p>\n\n\n\n<p>Nebojte se a ptejte se. I kdybyste měli pocit, že zbytečně. Napište nebo zavolejte na podporu vaší aerolinky a ujistěte se. Jedna společnost může mít úplně jiná pravidla než jiná a byla by škoda nevyužít to, na co máte nárok. </p>\n\n\n\n<p><strong>3) Koupíte letenky a spoléháte na štěstí </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Víme, že život s dětmi je tak trochu nepředvídatelný. No a úplně stejně je to u cestování. Naštěstí si můžete letenky pojistit a když nastanou jakékoli zdravotní komplikace, dostanete své peníze zpátky. My na to rádi využíváme pojištění storna od ERV pojišťovny, ale určitě jich bude víc. Jen pozor – pojištění se většinou musí udělat do 24-48 hodin od zakoupení letenek. </p>\n\n\n\n<p><strong>4) Nastupujete do letadla mezi prvními </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Čekáte u brány a ozve se, že teď můžou nastupovat rodiny s dětmi. Mezi prvními. A vy jdete. A pak sedíte a čekáte. Chyba! Snažte se využít “volnosti” před odletem na maximum. Často nastupujeme do letadla až na last call. Je zbytečné držet dítě na sedačce déle, než je nutné.</p>\n\n\n\n<p><strong>5) Před nástupem nevyměníte plenku </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Přebalovací pulty v letadle nejsou zrovna komfortní. Poslouží, ale zážitek to není. A tak se snažte jít miminko přebalit těsně předtím, než začne boarding. Díky tomu si možná nějaké to přebalení v letadle ušetříte – a u krátkých letů ho možná nevyužijete vůbec. </p>\n\n\n\n<p><strong>6) Myslíte si, že dítě neví, co ho čeká </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Ať už letíte se sebemenším miminkem, připravujte ho na ten let. Říkejte mu, kam pojedete, co se bude dít, jak dlouho to bude trvat, že bude nějaká kontrola, že bude u vzletu bumbat. Děti všechno vnímají a jsem přesvědčená, že i tohle je základ klidného a příjemného letu. </p>\n\n\n\n<p><strong>7) Jste nevhodně oblečení </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Komfortní oblečení, které má ideálně kapsy – to je to nejvhodnější, co můžete zvolit pro vás. Já ráda nosím třeba legíny + mikinu nebo svetr s velkými kapsami, do kterých při přebalování v letadle v klidu schovám vlhčené ubrousky i plenku. Kapsy jsou prostě základ pro let s dítětem. </p>\n\n\n\n<p><strong>8) Nevíte, jak si cestování ulehčit </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Většina lidí si zjistí co všechno musí, ale už je nenapadne řešit benefity, které můžou využít právě díky tomu, že letí s dítětem. Je spousta cest, jak si cestování můžete ulehčit a je škoda je nevyužívat.</p>\n\n\n\n<p><strong>9) Jste málo připravení  </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>Základ pro pohodový let je příprava – může vás potrápit bolest oušek, hlad, nuda. Ale všechno tohle jsou věci, kterým se dá předcházet! </p>\n\n\n\n<p><strong>10) Netěšíte se </strong></p>\n\n\n\n<ol>\n\n</ol>\n\n\n\n<p>A jsme u posledního, zato zásadního bodu! Když se budete na let těšit a budete k němu přistupovat pozitivně, mění to všechno. Nezapomeňte, že děti všechno vycítí 🙂 </p>\n\n\n\n<p>A pokud chcete být připravení opravdu na všechno a nebaví vás trávit čas hledáním nezaručených informací, je tu pro vás kurz Létání s miminkem a malými dětmi, který vás vším provede – od nákupu letenky, přes všechno, co vás může potkat na letišti i v letadle. </p>"
+  },
+  {
+   "slug": "kompletni-pruvodce-nejlepsi-misto-v-letadle-pro-deti-vyhody-nevyhody-a-nase-zkusenosti",
+   "title": "Kompletní průvodce – nejlepší místo v letadle pro děti. Výhody, nevýhody a naše zkušenosti.",
+   "excerpt": "Jednou z věcí, která může hodně ovlivnit to, jak bude váš let probíhat, je výběr správného místa. Proto vám dnes poradíme, jak si vybrat to nejideálnější místo v letadle, když letíte s malým dítětem.",
+   "publishedAt": "2025-01-16T06:34:34",
+   "categories": [],
+   "image": {
+    "src": "https://furtnekde.cz/wp-content/uploads/2025/01/jak-vybrat-mista.png",
+    "alt": "Kompletní průvodce – nejlepší místo v letadle pro děti. Výhody, nevýhody a naše zkušenosti."
+   },
+   "body": "<p>Cestování s dětmi může být někdy výzva. A jednou z věcí, která může hodně ovlivnit to, jak bude váš let probíhat, je výběr správného místa. Proto vám dnes poradíme, jak si vybrat to nejideálnější místo v letadle, když letíte s malým dítětem. </p>\n<h2>Má dítě v letadle nárok na vlastní sedadlo? </h2>\n\n\n<p>Pojďme to vzít ale pěkně od začátku – pokud cestujete s dítětem do dvou let, který nemá nárok na vlastní sedadlo, budete mít dítě po celou dobu letu na klíně. A nejen proto je výběr správného místa naprosto klíčový. </p>\n\n<p><em>S naším synem jsme začali létat, když mu bylo pár měsíců. Do dvou let věku jsme za sebou měli více než 20 letů – po Evropě, Americe i Kanadě. Nikdy jsme neplatili za to, aby měl samostatné sedadlo – to jsme si raději peníze schovali na další letenky 🙂 Zvládli jsme několik letů přes oceán v denní i noční hodinu. Nejkratší let měl hodinu a ten nejdelší něco přes 11. No a za tu dobu jsme nasbírali spoustu osvědčených tipů, které vám pomohou vybrat to nejlepší sedadlo pro pohodlný let. </em></p>\n\n<h2><strong>Proč je výběr sedadla důležitý pro cestování s dětmi?</strong></h2>\n\n<p>Za nás je výběr místa upřímně naprostý základ a VŽDY ho řešíme předem. Správné sedadlo vám může zajistit pohodlí a poskytnout větší soukromí. </p>\n\n<p>Co před rezervací místa zvážit?</p>\n\n<ul>\n<li><strong>Věk dítěte – </strong>malá miminka mají jiné potřeby než starší batolata, která se chtějí více hýbat. Nejmenší děti mohou mít také nárok na tzv. Bassinet, neboli postýlku, která se zavěšuje na stěnu v první řadě a dítě v ní může po dobu letu odpočívat. <br><br></li>\n\n<li><strong>Délka letu </strong>– na dálkových letech můžete vyřešit právě například bassinet, případně může být výhodné připlatit extra prostor na nohy. <br><br></li>\n\n<li><strong>Konkrétní letecká společnost </strong>– některé společnosti mají vyhrazeny speciální místa pro děti, tudíž nebudete moci vybírat za všech sedadel. <br><br></li>\n\n<li><strong>Kolik vás letí a jaké má letadlo uspořádání </strong>– letadla mají různé uspořádání sedadel a často si i výběrem správného letu se správným typem letadla můžete zajistit mnohem větší komfort. Detailněji o této technice mluvíme v našem online kurzu Letadlem s miminkem a malými dětmi, kde vás připravíme na let bez stresu.  </li>\n</ul>\n\n<h2><strong>Jaká sedadla jsou pro rodiny s dětmi ideální?</strong></h2>\n\n<h3><strong>1. Místa u okna</strong> </h3>\n\n<p>Za nás tohle boduje zkrátka vždycky. U menších miminkem můžete ocenit trochu více soukromí ve chvíli, kdy dítě natočíte k oknu – to se hodí například při kojení, krmení i uspávání, kdy děťátko nerozptyluje tolik podnětů. </p>\n\n<p>Starší děti pak mohou pozorovat vzlet, přistání a okolní krajinu, což je také na chvíli zabaví.  </p>\n\n<p>Pokud vám navíc dítě usne, oceníte možnost opřít se o stěnu a alespoň malinko si ulevit. </p>\n\n<p>Existují také speciální hračky na okna – ty my milujeme, protože to znamená, že si děťátko hraje a vy si můžete užívat ty boží výhledy. </p>\n\n<p>Pokud by vás zajímaly konkrétní hračky – my moc doporučujeme třeba tyhle spinnery nebo kalíšky. Na všechny tyto cestovní hračky dostanete s kódem FURTNEKDE10 10% slevu. Ve dvou letech malého teď hodně baví také nálepky. </p>\n\n<p><strong>Výhody:</strong></p>\n\n<ul>\n<li>Více soukromí – nikdo vás nebude rušit.</li>\n\n<li>Můžete se opřít o stěnu a vytvořit pro dítě pohodlnější prostor.</li>\n\n<li>Děti mohou sledovat dění venku, což je skvělý „zabiják času“.</li>\n\n<li>Pokud potřebuje soused vstát, nemusíte dítě budit a zvedat se.</li>\n</ul>\n\n<p><strong>Nevýhody:</strong></p>\n\n<ul>\n<li>Horší přístup k toaletám a k možnosti protáhnout si nohy.</li>\n\n<li>V případě, že letíte sami s dítětem a sedíte u okýnka, je obtížnější žádat o pomoc letušky.</li>\n</ul>\n\n<h3><strong>2. Místa u uličky</strong></h3>\n\n<p>Místo u uličky může být fajn volbou, pokud máte dítě, které potřebují častěji na toaletu nebo rády prozkoumávají prostor letadla a zkrátka víte, že se budou muset hýbat. </p>\n\n<p>Může být vhodné i pro děti, které mají strach z výšek, protože v tu chvíli nevidí z okénka. </p>\n\n<p><strong>Výhody:</strong></p>\n\n<ul>\n<li>Snadný přístup k toaletám a možnost projít se po letadle</li>\n\n<li>Možnost si na chvíli natáhnout nohy do uličky (pokud to situace umožní).</li>\n</ul>\n\n<p><strong>Nevýhody:</strong></p>\n\n<ul>\n<li>Lidé a vozíky v uličce mohou do vás narážet.</li>\n\n<li>Menší soukromí a hluk od procházejících cestujících.</li>\n</ul>\n\n<h3><strong>3. Sedadla s dětskou postýlkou (bulkhead seats)</strong></h3>\n\n<p>Pokud cestujete s miminkem na dálkových letech, mnoho aerolinek nabízí speciální sedadla s možností upevnění dětské postýlky. Tato sedadla jsou obvykle v přední části letadla a poskytují více prostoru. Je důležité si je rezervovat včas, protože bývají rychle obsazená. Občas vám je proaktivně nabídnou až na letišti, nicméně my vždy doporučujeme kontaktovat aerolinku předem a zeptat se na podmínky rezervace. </p>\n\n<p><strong>Výhody:</strong></p>\n\n<ul>\n<li>Více prostoru na nohy. </li>\n\n<li>Možnost využití dětské postýlky pro miminko.</li>\n\n<li>Snadnější přístup k toaletám a rychlejší výstup z letadla.</li>\n</ul>\n\n<p><strong>Nevýhody:</strong></p>\n\n<ul>\n<li>Tato místa bývají zpoplatněna.</li>\n\n<li>Menší možnost mít příruční zavazadlo u sebe (často je nutné ho uložit nad hlavou).</li>\n\n<li>Na některých typech letadel jsou mezi sedačkami opěrky rukou, které nelze zvednout (mohou vám překážet ve chvíli, kdy by raději dítě spalo na vašem klíně než v postýlce) </li>\n\n<li>Při vzletu, přistání a v případě turbulencí musíte dítě z postýlky vyndat a připoutat. </li>\n</ul>\n\n<h3><strong>Naše zkušenost:</strong> </h3>\n\n<p>Když jsme letěli do Kanady s naším synem, měli jsme možnost využít dětskou postýlku na letu s Lufthansou. Bylo to super, protože jsme měli více místa a on mohl v klidu spinkat – to tedy využil z 13hodinového letu 2 první hodiny. Ale i tak se nám extra místo hodilo. Cestou zpět s AirCanada už jsem z bassinetu tak nadšení nebyli, bylo v něm mnohem méně místa a posádka nebyla tolik ochotná. Proto doporučujeme posuzovat i dle konkrétních leteckých společností. </p>\n\n<h2><strong>Jak si zarezervovat ideální místo?</strong></h2>\n\n<ul>\n<li><strong>Online rezervace při nákupu letenek </strong>– vždy si zkontrolujte, zda letecká společnost nabízí možnost výběru sedadla při nákupu letenek. Některé společnosti to umožňují zdarma, zatímco jiné za poplatek.</li>\n\n<li><strong>Check-in na letišti </strong>– pokud nemáte možnost vybrat sedadlo online, zkuste být na letišti co nejdříve a vyžádat si u přepážky místa u okna nebo uličky.</li>\n</ul>\n\n\n<h2><strong>Kde tedy sedět v letadle s dětmi? </strong></h2>\n\n<p>Neexistuje jednoznačná odpověď. Pro někoho je ideální místo u okýnka, pro jiného u uličky. Důležité je vzít v úvahu věk dítěte, délku letu a vaše preference. Věříme ale, že teď máte trochu jasněji a budete si umět najít místa přesně podle svých preferencí. </p>\n<p><strong>Chcete více takových tipů?<br></strong>Přihlaste se k odběru našeho newsletteru. Každé úterý posíláme užitečný cestovací tip, který se vám bude hodit.</p>"
+  },
+  {
+   "slug": "cestovni-pojisteni-s-detmi-jak-vybrat-to-spravne",
+   "title": "Cestovní pojištění s dětmi – jak vybrat to správné?",
+   "excerpt": "Cestovní pojištění – jedna z věcí, bez které bychom jednoduše neodjeli. A pokud cestujete s malými dětmi, je potřeba o pojištění přemýšlet ještě více. Jak tedy vybrat to správné cestovní pojištění?",
+   "publishedAt": "2025-01-16T06:27:26",
+   "categories": [],
+   "image": {
+    "src": "https://furtnekde.cz/wp-content/uploads/2025/01/pojisteni-.png",
+    "alt": "Cestovní pojištění s dětmi – jak vybrat to správné?"
+   },
+   "body": "<p>Článek obsahuje affiliate odkazy, ze kterých můžeme získávat drobnou provizi od pojišťovny a vy zase slevu 🙂 </p>\n\n\n\n<p>Cestovní pojištění – jedna z věcí, bez které bychom jednoduše neodjeli. No a pokud cestujete s malými dětmi, je potřeba o pojištění přemýšlet ještě více. Asi to známe všichni – dětské nemoci přichází v tu nejméně vhodnou chvíli (…ale zase, která chvíle by byla vhodná, že…) </p>\n\n\n\n<h2><strong>Jak vybrat správné cestovní pojištění?</strong></h2>\n\n\n\n<p>Při výběru cestovního pojištění je důležité si uvědomit, že ne všechna pojištění jsou stejná. Na toto vždycky koukejte. </p>\n\n\n\n<p><strong>1. Spolehlivá pojišťovna</strong> </p>\n\n\n\n<p>To je asi základ – pokud totiž nastane problém s placením, nebo vás pojišťovna na místě nechá “ve štychu”, je vám cestovní pojištění na papíře k ničemu. Doporučujeme tedy vybírat na základě doporučení i recenzí a nejen podle ceny. </p>\n\n\n\n<p>My od těhotenství využíváme pojištění od <a href=\"https://www.ervpojistovna.cz/cs/cestovni-pojisteni\">ERV Evropské pojišťovny,</a> kterou jsme objevili, když jsme hledali, kdo vás pojistí i ke konci těhotenství. Pak jsme našli i pojištění storna letenek a ubytování, které se nám s Benym taky hodilo. No a krátkodobé cestovvní pojištění je základ. </p>\n\n\n\n<p><strong>2. Úroveň zdravotního krytí</strong></p>\n\n\n\n<p>Pokrytí zdravotních nákladů je to nejdůležitější. Při výběru pojištění se ujistěte, že je dostatečně vysoké, abyste v případě nečekané situace nemuseli platit z vlastní kapsy. Minimální doporučená částka na zdravotní ošetření je kolem 3–5 milionů Kč, ale pokud cestujete do zemí s vyššími náklady na zdravotní péči (např. USA), doporučuje se ještě vyšší limit.</p>\n\n\n\n<p><strong>3. Asistence na místě </strong></p>\n\n\n\n<p>Zjistěte si, jak se nečekaná událost na místě řeší – například do ERV Evropské pojišťovny stačí pouze zavolat na nonstop asistenční službu – a ta vás už navede do nejbližší ověřené nemocnice. Zároveň nabízí také službu českého lékaře na telefonu 24/7.</p>\n\n\n\n<p><strong>4. Pojištění odpovědnosti</strong></p>\n\n\n\n<p>Pokud cestujete s dětmi, je pojištění odpovědnosti za škodu snad ještě nutnější. Děti mohou snadno způsobit škodu někomu jinému, ať už jde o rozbití hotelového vybavení, nechtěné poškození cizího majetku nebo třeba nešťastný úraz na hřišti. Pojištění odpovědnosti vás chrání před vysokými náklady na náhradu škody. A ano, ty výdaje mohou být skutečně vysoké – doporučujeme krytí ve výši alespoň 3 milionů. </p>\n\n\n\n<p><strong>5.  Pojištění zavazadel / osobních věcí </strong></p>\n\n\n\n<p>Ztráta kufru může znamenat nejen stres, ale i finanční ztrátu. Pojištění zavazadel vás ochrání, pokud by došlo ke ztrátě nebo poškození zavazadel během cesty či do konce ke krádeži. </p>\n\n\n\n<p><strong>Nezapomeňte na pojištění storna </strong></p>\n\n\n\n<p>Přiznávám, že tohle pojištění jsme začali dělat až jako rodiče – a vyplatilo se nám při první cestě. Plány s dětmi se totiž můžou změnit, ale cena flexibilních letenek, u kterých snadno posunete termín bývá poměrně vysoká. Stejně jako ubytování, které občas zrušit vůbec nejde, nebo jen pár týdnů před odjezdem. </p>\n\n\n\n<p>V tu chvílí vám kryje záda právě <a href=\"https://www.ervpojistovna.cz/cs/pojisteni-storna-zajezdu\">pojištění storna,</a> my rádi využíváme právě ERV Evropskou pojišťovnu. Jednoduše si zadáte, jakou částku jste utratili a tedy chcete si ji pojistit a dle toho se vám vypočítá výše pojištění. </p>\n\n\n\n\n\n\n\n<p>Na co pozor </p>\n\n\n\n<ul>\n<li>Dle toho, za jak dlouho odjíždíte, se pojištění storna musí sjednat nejpozději 3 dny po objednání první služby / uhrazení zájezdu a zároveň ne později než 15 dnů před začátkem cesty.</li>\n\n\n\n<li>U levnější varianty pojištění storna platíte spoluúčast až 20 %<br></li>\n</ul>\n\n\n\n\n\n\n\n<p><strong>Doporučujeme ERV Evropskou pojišťovnu</strong></p>\n\n\n\n<p>Když cestujeme s dětmi, spoléháme na pojišťovnu, která nám zajistí kompletní ochranu a rychlou pomoc, pokud něco nejde podle plánu. Z naší zkušenosti můžeme doporučit ERV Evropskou pojišťovnu, která se specializuje na cestovní pojištění a nabízí řadu výhod, které ocení nejen každý rodič.</p>\n\n\n\n<p>Máme také radost, že vám s kódem FURTNEKDE20 můžeme nabídnout 20% slevu na krátkodobé cestovní pojištění po Evropě – <a href=\"https://online.ervpojistovna.cz/cestovni-pojisteni-online/volba-pojisteni.html?productType=SHORT&amp;discountCode=FURTNEKDE20\">klikejte sem.</a> </p>"
+  },
+  {
+   "slug": "cestovani-s-detmi-jak-na-to-aby-si-to-uzili-vsichni",
+   "title": "Cestování s dětmi: Jak na to, aby si to užili všichni",
+   "excerpt": "Cestování s dětmi může být nezapomenutelným dobrodružstvím, ale vyžaduje také trochu plánování. Pokud se správně připravíte, můžete si užít bezstarostné chvíle a vytvořit si vzpomínky, které budou děti i rodiče vyprávět ještě dlouho poté.",
+   "publishedAt": "2024-12-02T08:27:56",
+   "categories": [],
+   "image": {
+    "src": "https://furtnekde.cz/wp-content/uploads/2024/11/IMG_6389-scaled.jpeg",
+    "alt": "Cestování s dětmi: Jak na to, aby si to užili všichni"
+   },
+   "body": "<p>Cestování s dětmi může být nezapomenutelným dobrodružstvím, ale vyžaduje také trochu plánování. Pokud se správně připravíte, můžete si užít bezstarostné chvíle a vytvořit si vzpomínky, které budou děti i rodiče vyprávět ještě dlouho poté.</p>\n\n\n\n<h4>1. <strong>Plánujte s ohledem na děti</strong></h4>\n\n\n\n\n<p>Vyberte destinaci, která nabízí aktivity vhodné pro děti. Dětské hřiště, aquapark nebo interaktivní muzea jsou skvělými místy, kde se děti nejen zabaví, ale také něco naučí. Důležité je také zvážit délku cesty – příliš dlouhé přesuny mohou být pro děti únavné.</p>\n\n\n\n<h4>2. <strong>Zábava na cestě</strong></h4>\n\n\n\n<p>Ať už jedete autem, vlakem nebo letíte letadlem, nezapomeňte na zábavu. Knihy, omalovánky, hry na tabletu nebo audioknihy mohou děti zabavit na hodiny. Snažte se také zařadit pravidelné přestávky na protažení a občerstvení.</p>\n\n\n\n<h4>3. <strong>Zapojte děti do příprav</strong></h4>\n\n\n\n<p>Děti ocení, když se mohou podílet na plánování. Dejte jim možnost vybrat si jednu aktivitu nebo místo, kam by se chtěly podívat. Tím zvýšíte jejich nadšení a pocit, že jsou součástí dobrodružství.</p>\n\n\n\n<h4>4. <strong>Buďte flexibilní</strong></h4>\n\n\n\n<p>Plán je důležitý, ale ne vždy jde vše podle něj. Děti mohou být unavené, hladové nebo prostě chtít změnit plán. Nechte si prostor na improvizaci a nezapomeňte, že jde především o společné chvíle, ne o to „stihnout vše“.</p>\n\n\n\n<h4>5. <strong>Balte chytře</strong></h4>\n\n\n\n<p>Mějte vždy po ruce základní potřeby: oblíbené svačiny, vodu, náhradní oblečení a lékárničku. Pokud cestujete s malými dětmi, nezapomeňte na hračky, plenky a vlhčené ubrousky.</p>\n\n\n\n<h4>6. <strong>Dělejte fotky, ale nezapomínejte žít okamžikem</strong></h4>\n\n\n\n<p>Zachyťte krásné okamžiky, ale nezapomínejte si cestu užívat naplno. Děti si spíš než dokonalé fotografie budou pamatovat to, jak jste spolu skákali přes kameny nebo si užívali západ slunce.</p>\n\n\n\n<p>Cestování s dětmi je o nalezení rovnováhy mezi dobrodružstvím a odpočinkem. Přijměte drobné nepředvídatelnosti jako součást zážitku a užijte si radost, kterou cestování může přinést celé rodině. </p>"
+  }
+ ]
+}
