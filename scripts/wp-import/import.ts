@@ -138,7 +138,8 @@ async function main() {
   }
 
   const upsert = async (collection: 'pages' | 'posts', slug: string, data: Record<string, unknown>) => {
-    const found = await payload.find({ collection, where: { slug: { equals: slug } }, limit: 1, draft: true })
+    // Main table, not versions: legacy rows created before drafts were enabled have no version record.
+    const found = await payload.find({ collection, where: { slug: { equals: slug } }, limit: 1 })
     const existing = found.docs[0]
     console.log(`${apply ? '' : '[dry] '}${existing ? 'update' : 'create'} ${collection}/${slug}`)
     if (!apply) return
