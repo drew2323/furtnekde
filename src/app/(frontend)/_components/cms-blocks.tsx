@@ -10,6 +10,12 @@ import { Button, Heading, Section } from './ui'
 type Block = NonNullable<Page['layout']>[number]
 type SectionData = Extract<Block, { blockType: 'section' }>
 
+const campaignId = (value: unknown): number | undefined => {
+  const c = value && typeof value === 'object' ? (value as { id?: number; active?: boolean | null }) : null
+  if (c) return c.active === false ? undefined : c.id
+  return typeof value === 'number' ? value : undefined
+}
+
 export const mediaOf = (value: unknown): Media | null =>
   value && typeof value === 'object' && 'url' in value ? (value as Media) : null
 
@@ -98,7 +104,7 @@ export function CmsBlocks({ blocks, posts = [] }: { blocks?: Page['layout']; pos
           case 'fapiForm':
             return <Section className="cms-form" id={block.anchor || undefined} key={block.id}>{block.heading && <Heading>{block.heading}</Heading>}<FapiForm formId={block.formId} /></Section>
           case 'leadForm':
-            return <Section className="cms-form" id={block.anchor || undefined} key={block.id}>{block.heading && <Heading>{block.heading}</Heading>}<LeadForm askName={block.askName ?? true} buttonLabel={block.buttonLabel} withMessage={block.withMessage ?? false} /></Section>
+            return <Section className="cms-form" id={block.anchor || undefined} key={block.id}>{block.heading && <Heading>{block.heading}</Heading>}<LeadForm askName={block.askName ?? true} buttonLabel={block.buttonLabel} campaign={campaignId(block.campaign)} thankYouHref={block.thankYouHref || undefined} withMessage={block.withMessage ?? false} /></Section>
           case 'postList':
             return <Section className="articles" key={block.id}>{block.heading && <Heading>{block.heading}</Heading>}<PostCards posts={posts.slice(0, block.limit || 12)} /></Section>
           case 'text':

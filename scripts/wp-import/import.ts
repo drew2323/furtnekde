@@ -41,6 +41,16 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../.
 const fixHref = (href?: string | null) =>
   !href ? href : href === '/kurz-letadlem-s-detmi' ? '/letadlem-s-miminky-a-malymi-detmi' : href.replace(/&amp;/g, '&')
 
+// Sign-up forms of the old WP site and the Ecomail lists their automations hang on.
+const CAMPAIGNS: Record<string, { name: string; listId: number }> = {
+  'balici-seznam': { name: 'Balicí seznam zdarma', listId: 11 },
+  'cestovaci-tip': { name: 'Cestovací tip každé úterý', listId: 19 },
+  'jak-zacit-cestovat': { name: 'Jak začít cestovat s malými dětmi', listId: 22 },
+  'ebook-10-chyb': { name: 'E-book 10 chyb při létání', listId: 23 },
+  'tajny-podcast': { name: 'Tajná podcastová série', listId: 18 },
+  'vip-planovani': { name: 'VIP plánování dovolené', listId: 20 },
+}
+
 async function main() {
   const snap = JSON.parse(await fs.readFile(path.join(root, 'content/wp-snapshot.json'), 'utf8')) as Snapshot
   const payload = await getPayload({ config })
@@ -141,6 +151,7 @@ async function main() {
         return {
           blockType: 'leadForm', anchor: b.anchor || undefined, askName: b.askName,
           withMessage: b.withMessage, buttonLabel: b.buttonLabel,
+          campaign: b.campaign ? await campaign(b.campaign as string) : undefined,
         }
       case 'postList':
         return { blockType: 'postList', limit: 12 }
@@ -148,6 +159,21 @@ async function main() {
         console.warn(`  ! unknown block ${b.blockType} skipped`)
         return null
     }
+  }
+
+  const campaignIds = new Map<string, Promise<number | undefined>>()
+  const campaign = (key: string) => {
+    if (!campaignIds.has(key)) campaignIds.set(key, (async () => {
+      const def = CAMPAIGNS[key]
+      if (!def) { console.warn(`  ! unknown campaign ${key}`); return undefined }
+      const found = await payload.find({ collection: 'campaigns', where: { name: { equals: def.name } }, limit: 1 })
+      if (found.docs[0]) return found.docs[0].id
+      console.log(`${apply ? '' : '[dry] '}create campaigns/${def.name} -> Ecomail list ${def.listId}`)
+      if (!apply) return undefined
+      const doc = await payload.create({ collection: 'campaigns', data: { name: def.name, ecomailListId: def.listId, active: true } })
+      return doc.id
+    })())
+    return campaignIds.get(key)!
   }
 
   const upsert = async (collection: 'pages' | 'posts', slug: string, data: Record<string, unknown>) => {

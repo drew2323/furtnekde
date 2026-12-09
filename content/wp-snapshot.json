@@ -1330,7 +1330,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "balici-seznam"
     },
     {
      "blockType": "section",
@@ -1395,7 +1396,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": null
+     "anchor": null,
+     "campaign": "cestovaci-tip"
     }
    ]
   },
@@ -1423,7 +1425,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "cestovaci-tip"
     }
    ]
   },
@@ -1451,7 +1454,8 @@
      "askName": false,
      "withMessage": false,
      "buttonLabel": "to chci vědět",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "jak-zacit-cestovat"
     }
    ]
   },
@@ -1479,7 +1483,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "CHCI E-BOOK ZDARMA",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "ebook-10-chyb"
     }
    ]
   },
@@ -1523,7 +1528,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "tajny-podcast"
     },
     {
      "blockType": "section",
@@ -1588,7 +1594,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": null
+     "anchor": null,
+     "campaign": "tajny-podcast"
     }
    ]
   },
@@ -1616,7 +1623,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "dejte mi prosím vědět",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "vip-planovani"
     }
    ]
   },
@@ -1660,7 +1668,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": "form"
+     "anchor": "form",
+     "campaign": "jak-zacit-cestovat"
     },
     {
      "blockType": "section",
@@ -1725,7 +1734,8 @@
      "askName": true,
      "withMessage": false,
      "buttonLabel": "ODEBÍRAT",
-     "anchor": null
+     "anchor": null,
+     "campaign": "tajny-podcast"
     }
    ]
   },

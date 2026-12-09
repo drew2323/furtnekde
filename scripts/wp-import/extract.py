@@ -547,7 +547,37 @@ COLLAGE_ALT = 'Koláž fotek z našich cest s dětmi'
 COLLAGE_HEADING = 'blog'
 
 
+# WP Elementor form -> Ecomail campaign key (see import.ts CAMPAIGNS). Keyed by page slug,
+# with a heading override for pages that embed a second, different sign-up form.
+PAGE_CAMPAIGN = {
+    'odber-balici-seznam': 'balici-seznam',
+    'odber-cestovaci-utery': 'cestovaci-tip',
+    'odber-cestovani-s-detmi-webinar-short': 'jak-zacit-cestovat',
+    'odber-e-book': 'ebook-10-chyb',
+    'odber-podcast': 'tajny-podcast',
+    'odber-vip-sluzba': 'vip-planovani',
+    'odber-webinar-cesto-s-detmi': 'jak-zacit-cestovat',
+}
+HEADING_CAMPAIGN = {'cestovací tip': 'cestovaci-tip', 'podcast': 'tajny-podcast'}
+
+
+def assign_campaigns(pages: list) -> None:
+    for page in pages:
+        default = PAGE_CAMPAIGN.get(page['slug'])
+        if not default:
+            continue
+        heading = ''
+        for block in page['layout']:
+            if block.get('heading'):
+                heading = block['heading'].lower()
+            if block.get('blockType') == 'leadForm' and not block.get('withMessage'):
+                hit = next((v for k, v in HEADING_CAMPAIGN.items() if k in heading), None)
+                # The page's own first form always uses the page campaign.
+                block['campaign'] = default if block.get('anchor') else (hit or default)
+
+
 def apply_overrides(pages: list) -> None:
+    assign_campaigns(pages)
     home = next((p for p in pages if p['slug'] == '/'), None)
     if not home:
         return
