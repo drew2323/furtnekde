@@ -302,7 +302,7 @@ export interface Page {
             anchor?: string | null;
             heading?: string | null;
             /**
-             * Kam se kontakt přihlásí. Bez kampaně formulář nic neodešle (např. kontaktní formulář).
+             * Kam se kontakt přihlásí. Kontaktní formulář (se zprávou) kampaň nepotřebuje – zprávy chodí e-mailem.
              */
             campaign?: (number | null) | Campaign;
             askName?: boolean | null;

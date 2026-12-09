@@ -106,7 +106,7 @@ export const LeadFormBlock: Block = {
     { name: 'heading', type: 'text', label: 'Nadpis' },
     {
       name: 'campaign', type: 'relationship', relationTo: 'campaigns', label: 'Kampaň (seznam v Ecomailu)',
-      admin: { description: 'Kam se kontakt přihlásí. Bez kampaně formulář nic neodešle (např. kontaktní formulář).' },
+      admin: { description: 'Kam se kontakt přihlásí. Kontaktní formulář (se zprávou) kampaň nepotřebuje – zprávy chodí e-mailem.' },
     },
     { name: 'askName', type: 'checkbox', defaultValue: true, label: 'Ptát se na jméno' },
     { name: 'withMessage', type: 'checkbox', defaultValue: false, label: 'Pole pro zprávu' },

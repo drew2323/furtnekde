@@ -29,6 +29,11 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    /* Pre-answer the cookie bar so it never overlaps page content; consent tests start empty. */
+    storageState: {
+      cookies: [],
+      origins: [{ origin: 'http://localhost:3000', localStorage: [{ name: 'fn-consent-v1', value: '{"statistics":false,"at":"2026-01-01T00:00:00.000Z"}' }] }],
+    },
   },
   projects: [
     {

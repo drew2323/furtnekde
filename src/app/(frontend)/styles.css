@@ -36,3 +36,9 @@ body{color:var(--navy);background:#fbf8f3;font-size:16px}.container{width:min(12
 
 .lead-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-error { color: #b3261e; margin: 0; }
+
+.cookie-bar { position: fixed; z-index: 50; left: 1rem; right: 1rem; bottom: 1rem; max-width: 46rem; margin: 0 auto; display: grid; gap: 1rem; padding: 1.25rem; border-radius: 1rem; background: #fff; color: #1f2a2a; box-shadow: 0 12px 40px rgb(0 0 0 / 0.18); }
+.cookie-bar p { margin: 0.35rem 0 0.75rem; font-size: 0.95rem; }
+.cookie-bar__option { display: inline-flex; gap: 0.4rem; align-items: center; margin-right: 1.25rem; font-size: 0.95rem; }
+.cookie-bar__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; }
+.link-button { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
