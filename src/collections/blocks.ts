@@ -100,16 +100,20 @@ export const FapiFormBlock: Block = {
 
 export const LeadFormBlock: Block = {
   slug: 'leadForm',
-  labels: { singular: 'Přihlašovací formulář (placeholder)', plural: 'Přihlašovací formuláře' },
+  labels: { singular: 'Přihlašovací formulář', plural: 'Přihlašovací formuláře' },
   fields: [
     { name: 'anchor', type: 'text', label: 'Kotva (id)' },
     { name: 'heading', type: 'text', label: 'Nadpis' },
+    {
+      name: 'campaign', type: 'relationship', relationTo: 'campaigns', label: 'Kampaň (seznam v Ecomailu)',
+      admin: { description: 'Kam se kontakt přihlásí. Bez kampaně formulář nic neodešle (např. kontaktní formulář).' },
+    },
     { name: 'askName', type: 'checkbox', defaultValue: true, label: 'Ptát se na jméno' },
     { name: 'withMessage', type: 'checkbox', defaultValue: false, label: 'Pole pro zprávu' },
     { name: 'buttonLabel', type: 'text', required: true, defaultValue: 'Odeslat', label: 'Text tlačítka' },
     {
       name: 'thankYouHref', type: 'text', label: 'Děkovací stránka', validate: validateLinkHref,
-      admin: { description: 'Napojení na e-mailing zatím není aktivní; formulář nic neodesílá.' },
+      admin: { description: 'Nepovinné; přebije děkovací stránku nastavenou v kampani.' },
     },
   ],
 }

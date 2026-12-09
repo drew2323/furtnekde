@@ -71,6 +71,7 @@ export interface Config {
     media: Media;
     pages: Page;
     posts: Post;
+    campaigns: Campaign;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -82,6 +83,7 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
+    campaigns: CampaignsSelect<false> | CampaignsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -299,11 +301,15 @@ export interface Page {
         | {
             anchor?: string | null;
             heading?: string | null;
+            /**
+             * Kam se kontakt přihlásí. Bez kampaně formulář nic neodešle (např. kontaktní formulář).
+             */
+            campaign?: (number | null) | Campaign;
             askName?: boolean | null;
             withMessage?: boolean | null;
             buttonLabel: string;
             /**
-             * Napojení na e-mailing zatím není aktivní; formulář nic neodesílá.
+             * Nepovinné; přebije děkovací stránku nastavenou v kampani.
              */
             thankYouHref?: string | null;
             id?: string | null;
@@ -363,6 +369,33 @@ export interface Page {
   updatedAt: string;
   createdAt: string;
   _status?: ('draft' | 'published') | null;
+}
+/**
+ * Každá kampaň = jeden přihlašovací formulář napojený na seznam v Ecomailu. Automatizace (e-book, série e-mailů) se nastavují v Ecomailu na daném seznamu. Formulář na stránku přidáte blokem „Přihlašovací formulář“.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "campaigns".
+ */
+export interface Campaign {
+  id: number;
+  name: string;
+  active?: boolean | null;
+  /**
+   * Číslo seznamu z Ecomailu (Kontakty → Seznamy, číslo v adrese seznamu). Po uložení se ověří a doplní název.
+   */
+  ecomailListId: number;
+  ecomailListName?: string | null;
+  /**
+   * Štítky se přidají jen novým kontaktům.
+   */
+  tags?: string[] | null;
+  successMessage?: string | null;
+  /**
+   * Např. /dekujeme. Pokud je vyplněná, má přednost před zprávou.
+   */
+  thankYouHref?: string | null;
+  updatedAt: string;
+  createdAt: string;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -437,6 +470,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'posts';
         value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'campaigns';
+        value: number | Campaign;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -598,6 +635,7 @@ export interface PagesSelect<T extends boolean = true> {
           | {
               anchor?: T;
               heading?: T;
+              campaign?: T;
               askName?: T;
               withMessage?: T;
               buttonLabel?: T;
@@ -665,6 +703,21 @@ export interface PostsSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "campaigns_select".
+ */
+export interface CampaignsSelect<T extends boolean = true> {
+  name?: T;
+  active?: T;
+  ecomailListId?: T;
+  ecomailListName?: T;
+  tags?: T;
+  successMessage?: T;
+  thankYouHref?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

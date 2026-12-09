@@ -33,3 +33,6 @@ body{color:var(--navy);background:#fbf8f3;font-size:16px}.container{width:min(12
 /* Compact rhythm (PR #12 review): less vertical space between and inside sections. */
 .section{padding:clamp(2rem,3.6vw,3.5rem) 0}.cms-section--hero{padding-top:clamp(1.5rem,3vw,2.5rem)}.heading{margin:.2rem 0 .8rem}.prose h2{margin:1.4rem 0 .6rem}.prose h3{margin:1.1rem 0 .5rem}.prose p{margin:.6rem 0}.cms-cards{margin-top:1.5rem}.cms-gallery{margin-top:1.25rem}.cms-section__grid{gap:clamp(1.5rem,3.5vw,3rem)}.hero-actions{margin-top:1.25rem}.post-body{padding:clamp(1.75rem,4vw,3rem) 0}.post-cover{margin-bottom:1.5rem}
 @media(max-width:600px){.section{padding:1.9rem 0}}
+
+.lead-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-error { color: #b3261e; margin: 0; }
