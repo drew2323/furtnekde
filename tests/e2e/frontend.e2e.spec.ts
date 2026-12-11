@@ -131,6 +131,48 @@ test.describe('První schvalovací prototyp', () => {
     }
   })
 
+  test('všechny stránky používají společný rám designu F', async ({ page }) => {
+    for (const path of ['/', '/kurzy/letadlem-s-miminkem-a-malymi-detmi', '/blog/vzorovy-clanek']) {
+      await page.goto(`http://localhost:3000${path}`)
+      await expect(page.locator('.fnh > header .logo')).toBeVisible()
+      await expect(page.locator('.fnh > footer .fgrid')).toBeVisible()
+      await expect(page.locator('.site-header, .site-footer')).toHaveCount(0)
+    }
+  })
+
+  test('F mobilní menu má dotykový cíl alespoň 44 px a přepíná navigaci', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.goto('http://localhost:3000')
+
+    const header = page.locator('.fnh > header')
+    const menu = header.locator('.burger')
+    const summary = menu.locator('summary')
+    const navigation = menu.getByRole('navigation', { name: 'Mobilní navigace', includeHidden: true })
+
+    await expect(summary).toBeVisible()
+    const target = await summary.boundingBox()
+    expect(target).not.toBeNull()
+    expect(target!.width).toBeGreaterThanOrEqual(44)
+    expect(target!.height).toBeGreaterThanOrEqual(44)
+    expect(target!.y).toBeGreaterThanOrEqual(12)
+    await expect(navigation).toBeHidden()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+
+    await summary.click()
+    await expect(menu).toHaveAttribute('open', '')
+    await expect(navigation).toBeVisible()
+    const headerBox = await header.boundingBox()
+    const navigationBox = await navigation.boundingBox()
+    expect(navigationBox!.y).toBeCloseTo(headerBox!.y + headerBox!.height, 0)
+    expect(navigationBox!.x).toBeGreaterThanOrEqual(0)
+    expect(navigationBox!.x + navigationBox!.width).toBeLessThanOrEqual(390)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+
+    await summary.click()
+    await expect(menu).not.toHaveAttribute('open')
+    await expect(navigation).toBeHidden()
+  })
+
   test('náhled je noindex a focus je viditelný', async ({ page }) => {
     await page.goto('http://localhost:3000')
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)

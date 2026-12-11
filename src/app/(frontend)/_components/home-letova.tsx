@@ -1,6 +1,5 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Caveat, Fraunces, Inter, JetBrains_Mono } from 'next/font/google'
 import type { ReactNode } from 'react'
 
 import { safeLinkHref } from '@/lib/safe-link'
@@ -8,18 +7,13 @@ import { type HomeSection, type HomeSectionBlock, lexicalNodes, planHomeSections
 import type { Media, Page, Post } from '@/payload-types'
 import type { getSiteGlobals } from '../page-data'
 import { CmsBlocks, mediaOf } from './cms-blocks'
-import { CookieSettingsButton } from './cookie-consent'
+import { LetovaShell } from './letova-shell'
 import { LeadForm } from './lead-form'
-import './home-letova.css'
 
 /*
  * Homepage design "F · Letová" (approved 2026-12). All texts, images and links come from the CMS
  * page `/` and the navigation/footer globals; aviation details (gates, seats, stamps…) are decoration.
  */
-const serif = Fraunces({ subsets: ['latin', 'latin-ext'], axes: ['opsz'], style: ['normal', 'italic'], variable: '--fnh-serif' })
-const script = Caveat({ subsets: ['latin', 'latin-ext'], weight: '600', variable: '--fnh-script' })
-const sans = Inter({ subsets: ['latin', 'latin-ext'], variable: '--fnh-sans' })
-const mono = JetBrains_Mono({ subsets: ['latin', 'latin-ext'], variable: '--fnh-mono' })
 
 type Globals = Awaited<ReturnType<typeof getSiteGlobals>>
 const href = (value?: string | null) => safeLinkHref(value || '#')
@@ -36,37 +30,6 @@ function Img({ value, className, sizes = '(max-width: 900px) 100vw, 40vw', prior
 }
 
 const Paragraphs = ({ value }: { value: unknown }) => <>{lexicalNodes(value).map((node, i) => <p key={i}>{node.text}</p>)}</>
-
-function Header({ navigation }: { navigation: Globals['navigation'] }) {
-  const items = navigation.items || []
-  return <>
-    <div aria-hidden="true" className="flightbar"><div className="wrap"><span className="fn"><b>●</b> FN 2026 PRG → KAMKOLI</span><span>NÁSTUP: KDYKOLI</span><span>POSÁDKA: TEREZA, MAREK &amp; BEN</span><span>STAV: <b>VČAS</b></span></div></div>
-    <header className="wrap"><div className="hbar">
-      <Link aria-label="Furt někde – domů" className="logo" href="/"><b>furt někde</b></Link>
-      <nav aria-label="Hlavní navigace" className="main">
-        {items.map((item) => item.children?.length
-          ? <div className="dd" key={item.id}><button type="button">{item.label} <span aria-hidden="true">▾</span></button><div className="dd-menu">{item.children.map((child) => <Link href={href(child.href)} key={child.id}>{child.label}</Link>)}</div></div>
-          : <Link href={href(item.href)} key={item.id}>{item.label}</Link>)}
-      </nav>
-      {navigation.cta?.href && navigation.cta.label && <Link className="btn pink hcta" href={href(navigation.cta.href)}>{navigation.cta.label} →</Link>}
-      <details className="burger"><summary aria-label="Otevřít navigaci">☰</summary><nav aria-label="Mobilní navigace">
-        {items.flatMap((item) => item.children?.length ? item.children : [item]).map((item) => <Link href={href(item.href)} key={item.id}>{item.label}</Link>)}
-        {navigation.cta?.href && navigation.cta.label && <Link className="btn pink" href={href(navigation.cta.href)}>{navigation.cta.label} →</Link>}
-      </nav></details>
-    </div></header>
-  </>
-}
-
-function Footer({ footer }: { footer: Globals['footer'] }) {
-  return <footer><div className="wrap">
-    <div className="fgrid">
-      <div><Link className="logo" href="/"><b>furt někde</b></Link>{footer.tagline && <p>{footer.tagline}</p>}</div>
-      {Boolean(footer.links?.length) && <nav aria-label="Navigace v patičce"><h4>Odkazy</h4>{footer.links!.map((link) => <Link href={href(link.href)} key={link.id}>{link.label}</Link>)}</nav>}
-      {Boolean(footer.socials?.length) && <nav aria-label="Sociální sítě"><h4>Sledujte nás</h4>{footer.socials!.map((link) => <a href={href(link.href)} key={link.id} rel="noopener" target="_blank">{link.label}</a>)}</nav>}
-    </div>
-    <div className="fbot"><span>{footer.legal || '© Furt někde'}</span>{footer.email && <a href={`mailto:${footer.email}`}>{footer.email}</a>}<CookieSettingsButton /><span className="script">Děkujeme, že letíte s Furt někde ✈</span></div>
-  </div></footer>
-}
 
 function Hero({ section, coursesAnchor }: { section: Extract<HomeSection, { kind: 'hero' }>; coursesAnchor: string }) {
   const { block, mission, seen } = section
@@ -204,10 +167,5 @@ export function HomeLetova({ page, posts, globals }: { page: Page; posts: Post[]
     }
   }
 
-  return <div className={`fnh ${serif.variable} ${script.variable} ${sans.variable} ${mono.variable}`}>
-    <a className="skip-link" href="#obsah">Přeskočit na obsah</a>
-    <Header navigation={globals.navigation} />
-    <main className="wrap" id="obsah">{plan.map(render)}</main>
-    <Footer footer={globals.footer} />
-  </div>
+  return <LetovaShell globals={globals} mainClassName="wrap">{plan.map(render)}</LetovaShell>
 }
