@@ -24,7 +24,7 @@
 .fnh.fnp :where(.prose,.post-body,.article-body,.cms-text,.faq-list,.cms-section__copy,.info-box,.source-note) a:not(.button):not(.btn){color:var(--pinkd);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
 .fnh.fnp :where(.prose,.post-body,.article-body,.cms-text) img{border-radius:14px;margin:1.25rem 0}
 /* layout */
-.fnh.fnp .container{width:min(1160px,calc(100% - 3.5rem))}
+.fnh.fnp .container{width:min(1064px,calc(100% - 56px))}
 .fnh.fnp .section{padding:clamp(3rem,6vw,5.5rem) 0}
 .fnh.fnp main>section:first-child,.fnh.fnp main>.cms-section:first-child{padding-top:clamp(2.2rem,4.5vw,4rem)}
 /* buttons */
@@ -34,7 +34,7 @@
 .fnh.fnp .button--secondary{border-color:var(--navy);color:var(--navy)}
 .fnh.fnp .button--text{border-bottom-color:var(--pink);color:var(--navy)}
 /* cards & panels — boarding-pass paper */
-.fnh.fnp :where(.card,.cms-card,.article-card,.planning-card,.choice-card,.order-card,.info-box){background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 0 rgba(30,42,69,.04),var(--shadow)}
+.fnh.fnp :where(.card,.cms-card,.article-card,.planning-card,.choice-card,.info-box,.yes-card,.no-card){background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 0 rgba(30,42,69,.04),var(--shadow)}
 .fnh.fnp .article-card{padding:0;overflow:hidden}
 .fnh.fnp .article-card h3{font-size:1.2rem}
 .fnh.fnp .article-card:hover,.fnh.fnp .cms-card:hover{border-color:var(--pink)}
@@ -71,6 +71,16 @@
 /* newsletter band */
 .fnh.fnp .newsletter{background:var(--sage2)}
 @media (max-width:760px){
-  .fnh.fnp .container{width:calc(100% - 2.25rem)}
+  .fnh.fnp .container{width:calc(100% - 36px)}
   .fnh.fnp h1{font-size:clamp(2.1rem,9vw,2.8rem)}
 }
+/* QA fixes (#23) */
+.fnh>footer .logo{display:inline-block;padding-bottom:12px}
+.fnh.fnp .order-card{background:var(--navy);color:#fff;border-radius:22px;box-shadow:var(--shadow)}
+.fnh.fnp .order-card :where(h2,h3,.heading,strong){color:#fff}
+.fnh.fnp .order-card .eyebrow{color:var(--pink)}
+.fnh.fnp .source-note{padding:1rem 1.25rem;margin-top:2rem;border-left:4px solid var(--pink);background:var(--pink2);border-radius:0 12px 12px 0}
+.fnh.fnp .faq-list details p{padding:.8rem 2rem 0 0}
+.fnh.fnp :where(.prose,.article-body,.post-body,.cms-text) li::marker{color:var(--pink)}
+.fnh.fnp .article-body{font-size:1.06rem;line-height:1.7}
+.fnh.fnp .module-list span{font-variant-numeric:tabular-nums;min-width:2ch;color:var(--pinkd)}
