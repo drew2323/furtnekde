@@ -2,9 +2,10 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { ArrowRight, BookOpen, FileText, Map, Plane, Users } from 'lucide-react'
 import { CmsBlocks } from './_components/cms-blocks'
+import { HomeLetova } from './_components/home-letova'
 import { PageShell } from './_components/site'
 import { Button, Card, Heading, Section } from './_components/ui'
-import { getPageBySlug, getPosts } from './page-data'
+import { getPageBySlug, getPosts, getSiteGlobals } from './page-data'
 const heroImage = '/images/home/hero.webp'
 const flightImage = '/images/home/flight.webp'
 const planningImage = '/images/home/planning.webp'
@@ -36,8 +37,12 @@ export default async function HomePage() {
   const firstBlock = page?.layout?.[0]
   // Imported WordPress pages start with their own hero section; older CMS layouts rely on the page hero.
   if (hasCmsLayout && firstBlock?.blockType === 'section' && firstBlock.heading) {
-    const posts = page?.layout?.some((block) => block.blockType === 'postList') ? await getPosts() : []
-    return <PageShell><CmsBlocks blocks={page?.layout} posts={posts} /></PageShell>
+    const [posts, globals] = await Promise.all([
+      page?.layout?.some((block) => block.blockType === 'postList') ? getPosts() : Promise.resolve([]),
+      getSiteGlobals(),
+    ])
+    // Approved design "F · Letová"; every text, image and link still comes from the CMS.
+    return <HomeLetova globals={globals} page={page!} posts={posts} />
   }
   const title = page?.title || 'Rodina není brzda. Je to nový směr.'
   const summary = page?.summary || 'Pomáháme rodičům cestovat s dětmi s menším stresem, chytřejším plánem a větší radostí.'
