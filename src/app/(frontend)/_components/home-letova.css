@@ -199,8 +199,8 @@
 .fnh .skip-link{position:absolute;left:-9999px}.fnh .skip-link:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px}
 .fnh .dd button{font-weight:500}
 .fnh>header{position:relative;z-index:30}
-.fnh .burger summary{list-style:none;cursor:pointer;font-size:26px;line-height:1}.fnh .burger summary::-webkit-details-marker{display:none}
-.fnh .burger nav{position:absolute;top:64px;left:16px;right:16px;display:flex;flex-direction:column;gap:2px;background:#fff;padding:14px;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.15)}
+.fnh .burger summary{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;list-style:none;cursor:pointer;font-size:26px;line-height:1}.fnh .burger summary::-webkit-details-marker{display:none}
+.fnh .burger nav{position:absolute;top:100%;left:16px;right:16px;display:flex;flex-direction:column;gap:2px;background:#fff;padding:14px;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.15)}
 .fnh .burger nav a{padding:9px 10px;border-radius:10px;font-weight:500}.fnh .burger nav a:hover{background:var(--pink2)}.fnh .burger nav .btn{margin-top:8px;justify-content:center}
 .fnh .sec-intro{max-width:720px;color:var(--grey);margin:-10px 0 20px}
 .fnh .bp{color:inherit}
@@ -224,5 +224,6 @@
   .fnh .news .lead-form label{flex-basis:100%}
   .fnh .news .lead-form button{flex:1;justify-content:center}
   .fnh .wrap{padding:0 18px}
+  .fnh>header.wrap{padding-block:12px}
   .fnh .podnews{margin-top:66px}
 }
