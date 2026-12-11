@@ -1,0 +1,76 @@
+/*
+ * Design "F · Letová" for subpages (issue #23). Applies inside <LetovaShell variant="page"> (.fnh.fnp).
+ * home-letova.css resets margins/fonts for the homepage; here we re-establish a readable content rhythm
+ * and remap the legacy theme tokens used by styles.css onto the F palette.
+ */
+.fnh.fnp{--ink:#1e2a45;--cream:#faf6f1;--sand:#f2e4d5;--apricot:#f2e4d5;--seafoam:#e5ead9;--mint:#e5ead9;--blush:#f9dde3;--hot-pink:#c4577a;--radius:18px;--shadow:0 12px 34px rgba(30,42,69,.08)}
+.fnh.fnp main{min-height:50vh}
+/* typography */
+.fnh.fnp :where(h1,h2,h3){font-family:var(--fnh-serif),Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;color:var(--navy)}
+.fnh.fnp h1{font-size:clamp(2.4rem,5.4vw,4.4rem);max-width:17ch;margin:.4rem 0 1.25rem}
+.fnh.fnp h1 em,.fnh.fnp h2 em{font-style:italic;color:var(--pinkd)}
+.fnh.fnp h2{font-size:clamp(1.8rem,3.6vw,2.8rem);margin:0 0 1rem}
+.fnh.fnp h3{font-size:clamp(1.25rem,2vw,1.55rem);margin:0 0 .6rem}
+.fnh.fnp h4{font:600 12px var(--fnh-mono),ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--pinkd);margin:0 0 .6rem}
+.fnh.fnp p{margin:0 0 1rem}
+.fnh.fnp :where(ul,ol){margin:0 0 1.1rem;padding-left:1.3rem}
+.fnh.fnp li{margin:.25rem 0}
+.fnh.fnp blockquote{margin:1.5rem 0;padding:1rem 1.4rem;border-left:4px solid var(--pink);background:var(--paper);border-radius:0 12px 12px 0;font:italic 500 1.15rem/1.5 var(--fnh-serif),Georgia,serif}
+.fnh.fnp figure{margin:1.5rem 0}
+.fnh.fnp .lead{font-size:clamp(1.08rem,1.8vw,1.28rem);color:#3a4560;max-width:60ch}
+.fnh.fnp .eyebrow,.fnh.fnp .card-kicker{display:inline-flex;align-items:center;gap:.5rem;font:600 12px var(--fnh-mono),ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--pinkd);margin:0 0 .8rem}
+.fnh.fnp .eyebrow:before{content:"✈";display:inline;width:auto;height:auto;background:none;font-family:system-ui,sans-serif;letter-spacing:0;color:var(--pink)}
+/* body copy links */
+.fnh.fnp :where(.prose,.post-body,.article-body,.cms-text,.faq-list,.cms-section__copy,.info-box,.source-note) a:not(.button):not(.btn){color:var(--pinkd);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.fnh.fnp :where(.prose,.post-body,.article-body,.cms-text) img{border-radius:14px;margin:1.25rem 0}
+/* layout */
+.fnh.fnp .container{width:min(1160px,calc(100% - 3.5rem))}
+.fnh.fnp .section{padding:clamp(3rem,6vw,5.5rem) 0}
+.fnh.fnp main>section:first-child,.fnh.fnp main>.cms-section:first-child{padding-top:clamp(2.2rem,4.5vw,4rem)}
+/* buttons */
+.fnh.fnp .button{border-radius:999px;font:600 15px/1.2 var(--fnh-sans),system-ui,sans-serif;min-height:3rem;padding:.85rem 1.45rem;box-shadow:none;letter-spacing:0}
+.fnh.fnp .button--primary{background:var(--pink);color:#fff}
+.fnh.fnp .button--primary:hover{background:var(--pinkd)}
+.fnh.fnp .button--secondary{border-color:var(--navy);color:var(--navy)}
+.fnh.fnp .button--text{border-bottom-color:var(--pink);color:var(--navy)}
+/* cards & panels — boarding-pass paper */
+.fnh.fnp :where(.card,.cms-card,.article-card,.planning-card,.choice-card,.order-card,.info-box){background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 1px 0 rgba(30,42,69,.04),var(--shadow)}
+.fnh.fnp .article-card{padding:0;overflow:hidden}
+.fnh.fnp .article-card h3{font-size:1.2rem}
+.fnh.fnp .article-card:hover,.fnh.fnp .cms-card:hover{border-color:var(--pink)}
+/* heroes */
+.fnh.fnp :where(.article-hero,.course-hero){background:linear-gradient(180deg,var(--beige),var(--bg));border-bottom:1px dashed var(--line)}
+.fnh.fnp .article-hero{padding:clamp(3rem,7vw,6rem) 1.25rem}
+.fnh.fnp .cms-section--hero{background:radial-gradient(120% 90% at 100% 0%,var(--pink2) 0,transparent 55%),linear-gradient(180deg,var(--beige),var(--bg) 85%)}
+.fnh.fnp .cms-section--hero .eyebrow{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem}
+.fnh.fnp .cms-section__media img,.fnh.fnp .post-cover,.fnh.fnp .hero-photo{border-radius:22px}
+.fnh.fnp .article-meta{font:500 13px var(--fnh-mono),ui-monospace,monospace;letter-spacing:.06em;color:var(--grey)}
+/* article */
+.fnh.fnp .article-body h2{font-size:clamp(1.7rem,3.2vw,2.4rem);margin:3rem 0 1rem}
+.fnh.fnp .article-body h3{margin:2rem 0 .7rem}
+.fnh.fnp .toc{font-size:.95rem}
+.fnh.fnp .toc a{text-decoration:none}
+.fnh.fnp .toc a:hover{color:var(--pinkd)}
+.fnh.fnp .article-cta,.fnh.fnp .callout-inner{background:var(--navy);color:#fff;border-radius:22px}
+.fnh.fnp .article-cta :where(h2,h3),.fnh.fnp .callout-inner :where(h2,h3){color:#fff}
+.fnh.fnp .callout-inner .eyebrow{color:var(--pink)}
+.fnh.fnp .callout-inner .button--secondary{border-color:#fff;color:#fff}
+/* FAQ */
+.fnh.fnp .faq-list details{border-top:1px dashed var(--line)}
+.fnh.fnp .faq-list details:last-child{border-bottom:1px dashed var(--line)}
+.fnh.fnp .faq-list summary{font:600 1.08rem/1.4 var(--fnh-serif),Georgia,serif}
+.fnh.fnp .faq-list summary::marker{color:var(--pink)}
+/* forms (contact / lead / FAPI placeholder) */
+.fnh.fnp :where(.cms-form,.lead-form,.newsletter-box,.fapi-form,.form-placeholder){background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(1.25rem,3vw,2rem);box-shadow:var(--shadow)}
+.fnh.fnp :where(input:not([type=checkbox]):not([type=radio]),textarea,select){width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;padding:.8rem .95rem;font:inherit;color:var(--navy)}
+.fnh.fnp :where(input,textarea,select):focus{border-color:var(--pink);outline:3px solid var(--pink2);outline-offset:0}
+.fnh.fnp label{font-weight:600;font-size:.95rem}
+.fnh.fnp :where(.cms-form,.lead-form) button[type=submit]{background:var(--pink);color:#fff;border-radius:999px;padding:.85rem 1.5rem;font-weight:600}
+.fnh.fnp :where(.cms-form,.lead-form) button[type=submit]:hover{background:var(--pinkd)}
+.fnh.fnp .form-error{color:#b3261e}
+/* newsletter band */
+.fnh.fnp .newsletter{background:var(--sage2)}
+@media (max-width:760px){
+  .fnh.fnp .container{width:calc(100% - 2.25rem)}
+  .fnh.fnp h1{font-size:clamp(2.1rem,9vw,2.8rem)}
+}

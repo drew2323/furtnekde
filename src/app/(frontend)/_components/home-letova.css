@@ -18,7 +18,7 @@
 .fnh .mono{font-family:var(--fnh-mono),ui-monospace,monospace}
 .fnh .eyebrow{font:600 12px/1.4 var(--fnh-mono),ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--pinkd)}
 .fnh .script{font-family:var(--fnh-script),cursive}
-.fnh header{padding:18px 0}
+.fnh>header{padding:18px 0}
 .fnh .hbar{display:flex;align-items:center;gap:32px}
 .fnh .logo b{font:600 30px/1 var(--fnh-serif),Georgia,serif;letter-spacing:-.02em;position:relative}
 .fnh .logo b:after{content:"";position:absolute;left:4px;right:6px;bottom:-7px;height:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 8'%3E%3Cpath d='M2 5 Q25 1 50 4 T98 3' stroke='%23e8829f' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
@@ -55,7 +55,7 @@
 .fnh .news h2 small{display:block;margin-bottom:4px}
 .fnh .news form{flex:1;display:flex;gap:6px;background:#fff;border-radius:999px;padding:5px}
 .fnh .news input{flex:1;border:0;outline:0;background:none;padding:0 16px;font:inherit;min-width:0}
-.fnh footer{border-top:1px solid var(--line);padding:40px 0 30px;margin-top:20px}
+.fnh>footer{border-top:1px solid var(--line);padding:40px 0 30px;margin-top:20px}
 .fnh .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
 .fnh .fgrid p{color:var(--grey);font-size:14.5px;margin-top:16px;max-width:360px}
 .fnh .fgrid h4{font:600 12px var(--fnh-mono),ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--pinkd);margin-bottom:12px}
@@ -198,7 +198,7 @@
 /* --- integration with live components (nav, burger, lead form, generic CMS blocks) --- */
 .fnh .skip-link{position:absolute;left:-9999px}.fnh .skip-link:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px}
 .fnh .dd button{font-weight:500}
-.fnh header{position:relative;z-index:30}
+.fnh>header{position:relative;z-index:30}
 .fnh .burger summary{list-style:none;cursor:pointer;font-size:26px;line-height:1}.fnh .burger summary::-webkit-details-marker{display:none}
 .fnh .burger nav{position:absolute;top:64px;left:16px;right:16px;display:flex;flex-direction:column;gap:2px;background:#fff;padding:14px;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.15)}
 .fnh .burger nav a{padding:9px 10px;border-radius:10px;font-weight:500}.fnh .burger nav a:hover{background:var(--pink2)}.fnh .burger nav .btn{margin-top:8px;justify-content:center}

@@ -131,6 +131,15 @@ test.describe('První schvalovací prototyp', () => {
     }
   })
 
+  test('všechny stránky používají společný rám designu F', async ({ page }) => {
+    for (const path of ['/', '/kurzy/letadlem-s-miminkem-a-malymi-detmi', '/blog/vzorovy-clanek']) {
+      await page.goto(`http://localhost:3000${path}`)
+      await expect(page.locator('.fnh > header .logo')).toBeVisible()
+      await expect(page.locator('.fnh > footer .fgrid')).toBeVisible()
+      await expect(page.locator('.site-header, .site-footer')).toHaveCount(0)
+    }
+  })
+
   test('náhled je noindex a focus je viditelný', async ({ page }) => {
     await page.goto('http://localhost:3000')
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/)
