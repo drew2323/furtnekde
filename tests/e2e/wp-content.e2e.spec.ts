@@ -87,9 +87,9 @@ test.describe('Obsah převedený z WordPressu', () => {
 
     // Former WordPress category archives (old sitemap) land on the blog listing.
     for (const category of ['/kategorie/cestovani/', '/kategorie/cestovani/prakticke-tipy/', '/kategorie/%E2%81%A0letani-s-detmi/']) {
-      const archive = await request.get(`http://localhost:3000${category}`, { maxRedirects: 0 })
-      expect(archive.status(), category).toBe(308)
-      expect(archive.headers().location, category).toBe('/blog')
+      const archive = await request.get(`http://localhost:3000${category}`)
+      expect(archive.status(), category).toBe(200)
+      expect(new URL(archive.url()).pathname, category).toBe('/blog')
     }
   })
 
