@@ -84,6 +84,13 @@ test.describe('Obsah převedený z WordPressu', () => {
     expect(legacy.headers().location).toBe('/blog/cestovni-pojisteni-s-detmi-jak-vybrat-to-spravne')
     const duplicate = await request.get('http://localhost:3000/kurz-letadlem-s-detmi', { maxRedirects: 0 })
     expect(duplicate.headers().location).toBe('/letadlem-s-miminky-a-malymi-detmi')
+
+    // Former WordPress category archives (old sitemap) land on the blog listing.
+    for (const category of ['/kategorie/cestovani/', '/kategorie/cestovani/prakticke-tipy/', '/kategorie/%E2%81%A0letani-s-detmi/']) {
+      // /blog is a CMS page (absent from the test DB), so assert the redirect target, not its content.
+      const archive = await request.get(`http://localhost:3000${category}`, { maxRedirects: 2, failOnStatusCode: false })
+      expect(new URL(archive.url()).pathname, category).toBe('/blog')
+    }
   })
 
   test('neexistující stránka vrací 404', async ({ page }) => {
