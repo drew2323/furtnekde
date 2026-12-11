@@ -87,8 +87,8 @@ test.describe('Obsah převedený z WordPressu', () => {
 
     // Former WordPress category archives (old sitemap) land on the blog listing.
     for (const category of ['/kategorie/cestovani/', '/kategorie/cestovani/prakticke-tipy/', '/kategorie/%E2%81%A0letani-s-detmi/']) {
-      const archive = await request.get(`http://localhost:3000${category}`)
-      expect(archive.status(), category).toBe(200)
+      // /blog is a CMS page (absent from the test DB), so assert the redirect target, not its content.
+      const archive = await request.get(`http://localhost:3000${category}`, { maxRedirects: 2, failOnStatusCode: false })
       expect(new URL(archive.url()).pathname, category).toBe('/blog')
     }
   })
