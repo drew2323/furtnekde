@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
     return [
       { source: '/kurz-letadlem-s-detmi', destination: '/letadlem-s-miminky-a-malymi-detmi', permanent: true },
       ...posts.map((slug) => ({ source: `/${slug}`, destination: `/blog/${slug}`, permanent: true })),
+      // WordPress category archives have no counterpart; send them to the blog listing.
+      { source: '/kategorie/:path*', destination: '/blog', permanent: true },
     ]
   },
   images: {

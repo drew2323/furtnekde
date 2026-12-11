@@ -84,6 +84,13 @@ test.describe('Obsah převedený z WordPressu', () => {
     expect(legacy.headers().location).toBe('/blog/cestovni-pojisteni-s-detmi-jak-vybrat-to-spravne')
     const duplicate = await request.get('http://localhost:3000/kurz-letadlem-s-detmi', { maxRedirects: 0 })
     expect(duplicate.headers().location).toBe('/letadlem-s-miminky-a-malymi-detmi')
+
+    // Former WordPress category archives (old sitemap) land on the blog listing.
+    for (const category of ['/kategorie/cestovani/', '/kategorie/cestovani/prakticke-tipy/', '/kategorie/%E2%81%A0letani-s-detmi/']) {
+      const archive = await request.get(`http://localhost:3000${category}`, { maxRedirects: 0 })
+      expect(archive.status(), category).toBe(308)
+      expect(archive.headers().location, category).toBe('/blog')
+    }
   })
 
   test('neexistující stránka vrací 404', async ({ page }) => {
