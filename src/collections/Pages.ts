@@ -1,4 +1,5 @@
 import type { CollectionConfig } from 'payload'
+import { publishMcpCreates } from '@/lib/mcp'
 import { validateLinkHref } from '@/lib/safe-link'
 import { pageBlocks } from './blocks'
 
@@ -68,5 +69,6 @@ export const Pages: CollectionConfig = {
     },
     { name: 'layout', type: 'blocks', blocks: pageBlocks, label: 'Obsahové bloky' },
   ],
+  hooks: { beforeOperation: [publishMcpCreates] },
   versions: { drafts: true, maxPerDoc: 20 },
 }

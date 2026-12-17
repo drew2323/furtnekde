@@ -1,4 +1,5 @@
 import type { CollectionConfig } from 'payload'
+import { publishMcpCreates } from '@/lib/mcp'
 
 export const Posts: CollectionConfig = {
   slug: 'posts',
@@ -24,5 +25,6 @@ export const Posts: CollectionConfig = {
     { name: 'publishedAt', type: 'date', required: true, label: 'Datum publikace', admin: { position: 'sidebar' } },
     { name: 'content', type: 'richText', required: true, label: 'Obsah článku' },
   ],
+  hooks: { beforeOperation: [publishMcpCreates] },
   versions: { drafts: true, maxPerDoc: 20 },
 }

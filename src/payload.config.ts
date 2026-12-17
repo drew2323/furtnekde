@@ -4,6 +4,7 @@ import path from 'path'
 import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
+import { mcpPlugin } from '@payloadcms/plugin-mcp'
 
 import { Users } from './collections/Users'
 import { Media } from './collections/Media'
@@ -11,6 +12,7 @@ import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Campaigns } from './collections/Campaigns'
 import { Footer, Navigation } from './globals/site'
+import { mcpOptions } from './lib/mcp'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -35,5 +37,5 @@ export default buildConfig({
     },
   }),
   sharp,
-  plugins: [],
+  plugins: [mcpPlugin(mcpOptions)],
 })
