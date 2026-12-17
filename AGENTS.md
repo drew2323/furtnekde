@@ -6,8 +6,8 @@
 4. Neměň nic mimo scope issue. Nutnou vedlejší změnu nejprve popiš v issue; bez schválení ji nedělej.
 5. Behaviorální změny vyvíjej test-first. U změn aplikace nebo runtime spusť `./scripts/quality.sh`. U docs-only změny stačí kontrola odkazů a formátu; u samostatné změny shell skriptu minimálně `sh -n <script>`. Vždy přesně uveď, co proběhlo a co ne.
 6. PR musí odkazovat na příslušné issue a obsahovat shrnutí, testy, rizika a ověřenou Coolify preview URL. U čistě dokumentační změny napiš `Preview: not required (docs-only)`.
-7. Agent smí commitnout, pushnout a otevřít draft PR. Po dokončení předá issue Dev Leadovi. Agent nesmí sám mergeovat, spouštět produkční deploy, předávat práci přímo člověku ani uzavřít issue jako `done`.
-8. Dev Lead vyhodnotí důkazy a rozhodne o opravě, dalším ověření nebo lidském review. Připomínky se opravují na stejné branchi. Issue jde do `done` až po schváleném merge a ověření cílového prostředí.
+7. Dev Lead neexistuje; celý cyklus dělá agent. Commitne, pushne, otevře PR, ověří preview a po zeleném CI a ověřeném preview PR sám squash-mergne (merge = produkční deploy).
+8. Po deployi agent ověří produkci (`./scripts/verify.sh`, dotčené cesty), výsledek zapíše do issue a issue uzavře. Opravy jdou na stejnou branch, po merge novým PR. Nejasné nebo rizikové rozhodnutí agent konzultuje s vlastníkem (David).
 9. Produkční data, tajemství, migrace, importy, změny Coolify a přechod živé domény vyžadují explicitní scope issue, zálohu a rollback plán. Tajemství nikdy necommituj ani nevypisuj.
 10. Pokud je issue nejasné nebo preview/CI nefunguje, zastav se a zapiš konkrétní blocker. Nerozšiřuj práci odhadem.
 

@@ -51,6 +51,6 @@ Před prací si přečti `AGENTS.md`. Stabilní informace o prostředích, previ
 
 Standardní tok je:
 
-`issue → samostatná branch → testy → draft PR + preview → Dev Lead → lidské review → merge → produkční ověření`
+`issue → samostatná branch → testy → PR + preview → merge agentem → produkční ověření → uzavření issue`
 
 Bez aktivního issue se změna nezačíná. Produkční merge, deploy ani práci s produkčními daty agent neschvaluje sám.

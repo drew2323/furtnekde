@@ -7,7 +7,7 @@ Tento dokument obsahuje pouze stabilní provozní kontrakt. Aktuální změny, i
 | Prostředí | URL | Data | Účel |
 |---|---|---|---|
 | Local | `http://localhost:3000` | lokální PostgreSQL z `docker-compose.yml` | vývoj a testy |
-| Preview | URL vytvořená Coolify a vložená do PR | oddělená sdílená preview DB | lidské review PR |
+| Preview | URL vytvořená Coolify a vložená do PR | oddělená sdílená preview DB | ověření agentem před merge |
 | Test production | dočasná doména z Coolify (viz Coolify aplikace) | testovací production DB | ověření `main` před spuštěním značky |
 | Live WordPress | `https://furtnekde.cz` | stávající produkční data | zůstává beze změny do schváleného launch issue |
 
@@ -26,14 +26,13 @@ Přístupy a secrets jsou v příslušných systémech, nikdy v repozitáři neb
 
 ## Delivery workflow
 
-1. Zadavatel nebo Dev Lead vytvoří issue v aktuálním projektovém nástroji s outcome, scope a acceptance criteria.
-2. Dev Lead předá implementačně připravené issue jednomu vývojovému agentovi. Agent vytvoří branch s identifikátorem issue.
+1. Zadavatel (vlastník) nebo agent vytvoří issue v aktuálním projektovém nástroji s outcome, scope a acceptance criteria.
+2. Jedno issue řeší jeden agent na branchi s identifikátorem issue.
 3. Agent implementuje pouze issue; průběžný stav a blockery píše do issue.
-4. U změny aplikace/runtime spustí `./scripts/quality.sh`; docs-only změna používá cílené kontroly z `AGENTS.md`. Potom pushne branch a otevře draft PR.
+4. U změny aplikace/runtime spustí `./scripts/quality.sh`; docs-only změna používá cílené kontroly z `AGENTS.md`. Potom pushne branch a otevře PR.
 5. Coolify vytvoří preview. Agent ověří `./scripts/verify.sh <preview-url>` a vloží URL i výsledek do PR a issue.
-6. Agent předá issue Dev Leadovi. Lead zkontroluje scope, gates a důkazy a rozhodne, zda práci vrátit, dále ověřit nebo vyžádat lidské review.
-7. Pouze člověk schválí merge do `main`. Merge spustí deployment test production.
-8. Po deployi se ověří `./scripts/verify.sh <test-production-url>`. Issue se uzavře až po požadovaném ověření.
+6. Při zeleném CI a ověřeném preview agent PR squash-mergne do `main`. Merge spustí produkční deployment.
+7. Agent počká na dokončení deploye, ověří `./scripts/verify.sh <production-url>` a dotčené cesty a uzavře issue.
 
 Chybějící CI nebo preview je blocker review. Agent nesmí použít production deployment jako náhradu preview.
 
