@@ -137,7 +137,7 @@ const instructions = `CMS webu Furt někde (cestovatelský web, čeština). Nov�
 - Obrázky: uploadMedia vrátí id; to dej do image / gallery / posts.image. Alt text vždy česky.
 - Odkazy (href): interní cesta "/…", kotva "#…" nebo plná https:// adresa.
 - Landing page s e-mailovým formulářem: 1) najdi nebo vytvoř kampaň (campaigns: name, ecomailListId = číslo seznamu v Ecomailu, successMessage nebo thankYouHref), 2) vytvoř stránku s blokem {blockType:"leadForm", heading, campaign: <id kampaně>, buttonLabel}. Automatizace (e-book apod.) se nastavují v Ecomailu na daném seznamu.
-- Navigace (global navigation) a patička (global footer) se mění přes update global; pošli celé pole items/links.
+- Navigace (global navigation) a patička (global footer) se mění přes update global; pošli celé pole items/links bez klíčů "id" (find je vrací, update global je odmítne).
 - Po změně stránky vrať uživateli odkaz na https://furtnekde.cz/<slug>.`
 
 export const mcpOptions: MCPPluginConfig = {
