@@ -25,7 +25,6 @@
 .fnh.fnp :where(.prose,.post-body,.article-body,.cms-text) img{border-radius:14px;margin:1.25rem 0}
 /* layout */
 .fnh.fnp .container{width:min(1064px,calc(100% - 56px))}
-.fnh.fnp .section{padding:clamp(3rem,6vw,5.5rem) 0}
 .fnh.fnp main>section:first-child,.fnh.fnp main>.cms-section:first-child{padding-top:clamp(2.2rem,4.5vw,4rem)}
 /* buttons */
 .fnh.fnp .button{border-radius:999px;font:600 15px/1.2 var(--fnh-sans),system-ui,sans-serif;min-height:3rem;padding:.85rem 1.45rem;box-shadow:none;letter-spacing:0}
